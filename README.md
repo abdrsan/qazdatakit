@@ -20,10 +20,10 @@ After installation, run `qazdata refresh study.sqlite population --manifest firs
 
 ## Install
 
-With Git and Python 3.11–3.14, install the alpha after the release tag is available. Private checkouts require authorized access.
+Use Git and Python 3.11–3.14 in a fresh virtual environment. This command pins the public alpha candidate while release checks are pending.
 
 ```sh
-python -m pip install "qazdatakit[export,mcp] @ git+https://github.com/abdrsan/qazdatakit.git@v0.1.0a1"
+python -m pip install "qazdatakit[export,mcp] @ git+https://github.com/abdrsan/qazdatakit.git@7ff58441cad24f5f500f90cddbaaf123aa6ea5f9"
 qazdata search population
 ```
 

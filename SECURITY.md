@@ -7,11 +7,8 @@ There is no back-port branch.
 
 ## Reporting a vulnerability
 
-Report suspected vulnerabilities **privately** through **GitHub Private
-Vulnerability Reporting** (Security → Report a vulnerability on the project
-repository — private by default; the owner enables it at publication).
-Until the repository is public, use the existing private collaboration
-channel. Never paste secrets, tokens or personal data into an issue.
+Use [GitHub private vulnerability reporting](https://github.com/abdrsan/qazdatakit/security/advisories/new).
+Never paste secrets, tokens or personal data into an issue.
 
 Include: affected version, impact, environment, and a minimal redacted
 reproduction. We aim to acknowledge reports within 7 days.

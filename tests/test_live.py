@@ -1,3 +1,5 @@
+from contextlib import ExitStack
+
 import pytest
 
 from qazdatakit import Kazakhstan
@@ -36,16 +38,27 @@ def test_real(dataset, filters):
 
 
 @pytest.fixture(scope="module")
-def catalog_client():
-    with Kazakhstan(retries=2) as kz, kz.net.batch():
-        yield kz
+def publisher_clients():
+    # Start each deadline on first use so slow publishers cannot starve others.
+    with ExitStack() as stack:
+        clients = {}
+
+        def client(dataset):
+            source = Kazakhstan.describe(dataset).source
+            if source not in clients:
+                kz = stack.enter_context(Kazakhstan(retries=2, batch_budget=900))
+                stack.enter_context(kz.net.batch())
+                clients[source] = kz
+            return clients[source]
+
+        yield client
 
 
 @pytest.mark.parametrize(
     "dataset", [series_case(d.id) for d in Kazakhstan.sources() if "." in d.id]
 )
-def test_catalog_live(dataset, catalog_client):
-    frame = catalog_client.get(dataset)
+def test_catalog_live(dataset, publisher_clients):
+    frame = publisher_clients(dataset).get(dataset)
     assert frame.attrs["requests"] and frame.value.notna().any()
     assert not frame.duplicated(["region", "date"]).any()
     if frame.attrs["source"] == "World Bank WDI":
@@ -53,7 +66,7 @@ def test_catalog_live(dataset, catalog_client):
 
 
 @pytest.mark.bns
-def test_live_panel_quality_and_raw_dates(catalog_client, tmp_path):
+def test_live_panel_quality_and_raw_dates(publisher_clients, tmp_path):
     """Compare current publisher rows with the panel. Allow upstream corrections."""
     import json
 
@@ -62,6 +75,7 @@ def test_live_panel_quality_and_raw_dates(catalog_client, tmp_path):
     from qazdatakit.output import export
 
     key = "labor.regional_unemployment"
+    catalog_client = publisher_clients(key)
     source = catalog_client.get(key)
     national = source.loc[(source.region == "Kazakhstan") & (source.date == "2019")]
     panel = catalog_client.panel([key, "labor.employed"], 2019, 2019)

@@ -2,10 +2,10 @@
 
 **Публичная альфа. Экспериментальная версия, пока не рекомендуем для промышленного использования.**
 
-100 рядов из шести источников Казахстана и международных организаций доступны через Python, CLI и MCP. Для установки после выхода тега нужны Git и Python 3.11–3.14.
+100 рядов из шести источников Казахстана и международных организаций доступны через Python, CLI и MCP. Установите проверяемую версию из конкретного коммита в новом виртуальном окружении с Git и Python 3.11–3.14. Релизный тег пока не создан.
 
 ```sh
-python -m pip install "qazdatakit[export,mcp] @ git+https://github.com/abdrsan/qazdatakit.git@v0.1.0a1"
+python -m pip install "qazdatakit[export,mcp] @ git+https://github.com/abdrsan/qazdatakit.git@7ff58441cad24f5f500f90cddbaaf123aa6ea5f9"
 qazdata search population
 qazdata refresh study.sqlite population
 qazdata status population --warehouse study.sqlite

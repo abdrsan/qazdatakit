@@ -2,6 +2,8 @@
 
 ## Unreleased · 0.1.0a1
 
+- Isolate live catalog test deadlines by publisher and pin pre-release installation to a public commit.
+
 - Add bilingual alpha installation instructions and public-only CI, health and security checks.
 
 - Check manifest destinations before refresh. Publish complete JSON without overwriting existing files and preserve CLI results on late write failures.
