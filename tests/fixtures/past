@@ -1,0 +1,33 @@
+<rates>
+    <generator>Synthetic Fixture Builder</generator>
+    <title>Sample official exchange rate feed (synthetic test data)</title>
+    <link>example.invalid</link>
+    <description>Synthetic contract fixture. Not real exchange rates.</description>
+    <copyright>example.invalid</copyright>
+    <date>15.01.2024</date>
+
+                        <item>
+            <fullname>SAMPLE DOLLAR</fullname>
+            <title>AUD</title>
+            <description>305.50</description>
+            <quant>1</quant>
+            <index />
+            <change>0.00</change>
+            </item>
+                    <item>
+            <fullname>SAMPLE US DOLLAR</fullname>
+            <title>USD</title>
+            <description>460.25</description>
+            <quant>1</quant>
+            <index />
+            <change>0.00</change>
+            </item>
+                    <item>
+            <fullname>SAMPLE SUMS</fullname>
+            <title>UZS</title>
+            <description>4.10</description>
+            <quant>100</quant>
+            <index />
+            <change>0.00</change>
+            </item>
+                    </rates>

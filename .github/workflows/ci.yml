@@ -1,0 +1,101 @@
+name: CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.event.repository.private == false && github.event.repository.fork == false
+    timeout-minutes: 15
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.11', '3.12', '3.13', '3.14']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: '0.14.0'
+      - run: uv lock --check
+      - run: uv sync --locked --all-extras --python ${{ matrix.python }}
+      - run: uv run --no-sync ruff format --check src tests scripts examples
+      - run: uv run --no-sync ruff check src tests scripts examples
+      - run: uv run --no-sync mypy src
+      - id: offline
+        env:
+          PYTEST_ADDOPTS: ${{ matrix.python == '3.13' && '--cov=qazdatakit --cov-report=term-missing' || '' }}
+        run: uv run --no-sync pytest -m "not live"
+      - name: Secret scan
+        run: |
+          status=0
+          git grep -IlE "(api[_-]?key|secret|passwd|password|private_key|bearer)[[:space:]]*[:=][[:space:]]*[\"'][-A-Za-z0-9_]{16,}" -- src tests scripts examples data pyproject.toml .github || status=$?
+          case "$status" in
+            0) echo "Possible secret committed"; exit 1 ;;
+            1) exit 0 ;;
+            *) exit "$status" ;;
+          esac
+      - run: uv build
+      - run: uv run --no-sync python scripts/check_dist.py
+      - name: Wheel install + CLI smoke
+        if: matrix.python == '3.13'
+        run: |
+          uv export --locked --no-dev --all-extras --no-emit-project --no-hashes > "$RUNNER_TEMP/constraints.txt"
+          uv venv --python 3.13 "$RUNNER_TEMP/whl-smoke"
+          source "$RUNNER_TEMP/whl-smoke/bin/activate"
+          uv pip install -c "$RUNNER_TEMP/constraints.txt" dist/*.whl
+          uv pip check
+          qazdata search population | python -c "import json, sys; assert any(d['id'] == 'population' for d in json.load(sys.stdin))"
+      - name: MCP stdio smoke
+        if: matrix.python == '3.13'
+        run: |
+          source "$RUNNER_TEMP/whl-smoke/bin/activate"
+          wheel=(dist/*.whl)
+          uv pip install -c "$RUNNER_TEMP/constraints.txt" "${wheel[0]}[mcp]"
+          uv pip check
+          python - <<'PY'
+          import asyncio
+          import sys
+          from pathlib import Path
+          from mcp import ClientSession, StdioServerParameters
+          from mcp.client.stdio import stdio_client
+
+          async def smoke():
+              params = StdioServerParameters(command=str(Path(sys.executable).with_name("qazdata")), args=["mcp"])
+              async with asyncio.timeout(30), stdio_client(params) as streams, ClientSession(*streams) as client:
+                  await client.initialize()
+                  result = await client.call_tool("search_datasets", {"query": "inflation"})
+                  assert not result.isError and "FP.CPI.TOTL.ZG" in str(result.content)
+
+          asyncio.run(smoke())
+          PY
+  os-smoke:
+    if: github.event.repository.private == false && github.event.repository.fork == false
+    timeout-minutes: 15
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: '0.14.0'
+      - run: uv sync --locked --all-extras --no-install-project --python 3.13
+      - run: uv build --wheel
+      - name: Install wheel with locked dependencies
+        shell: bash
+        run: uv pip install --no-deps dist/*.whl
+      - run: uv run --no-sync pytest -m "not live" -x -q

@@ -1,0 +1,38 @@
+<rss version="2.0">
+    <channel>
+        <generator>Synthetic Fixture Builder</generator>
+        <title>Sample official exchange rate feed (synthetic test data)</title>
+        <link>example.invalid</link>
+        <description>Synthetic contract fixture. Not real exchange rates.</description>
+        <language>ru</language>
+        <copyright>example.invalid</copyright>
+
+                                    <item>
+                    <title>AUD</title>
+                    <pubDate>27.12.2026</pubDate>
+                    <description>320.50</description>
+                    <quant>1</quant>
+                    <index />
+                    <change>0.00</change>
+                    <link />
+                </item>
+                            <item>
+                    <title>USD</title>
+                    <pubDate>27.12.2026</pubDate>
+                    <description>490.25</description>
+                    <quant>1</quant>
+                    <index />
+                    <change>0.00</change>
+                    <link />
+                </item>
+                            <item>
+                    <title>UZS</title>
+                    <pubDate>27.12.2026</pubDate>
+                    <description>4.10</description>
+                    <quant>100</quant>
+                    <index />
+                    <change>0.00</change>
+                    <link />
+                </item>
+                            </channel>
+</rss>

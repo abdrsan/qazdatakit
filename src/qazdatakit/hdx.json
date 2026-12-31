@@ -1,0 +1,1330 @@
+[
+  {
+    "id": "hdx.cod-ab-kaz",
+    "title": "Kazakhstan - Subnational Administrative Boundaries",
+    "names": {
+      "en": "Kazakhstan - Subnational Administrative Boundaries"
+    },
+    "category": "geography",
+    "source": "UNHCR from Open Street Map",
+    "url": "https://data.humdata.org/dataset/cod-ab-kaz",
+    "format": "GeoJSON, Geodatabase, SHP, XLSX",
+    "terms": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+    "observed_history": "[2023-01-05T00:00:00 TO 2023-01-05T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.cod-ps-kaz",
+    "title": "Kazakhstan - Subnational Population Statistics",
+    "names": {
+      "en": "Kazakhstan - Subnational Population Statistics"
+    },
+    "category": "demography",
+    "source": "National Statistics Office of Kazakhstan",
+    "url": "https://data.humdata.org/dataset/cod-ps-kaz",
+    "format": "CSV, XLSX",
+    "terms": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+    "observed_history": "[2021-01-01T00:00:00 TO 2023-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.dhs-data-for-kazakhstan",
+    "title": "Kazakhstan - National Demographic and Health Data",
+    "names": {
+      "en": "Kazakhstan - National Demographic and Health Data"
+    },
+    "category": "health",
+    "source": "The DHS Program",
+    "url": "https://data.humdata.org/dataset/dhs-data-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Other",
+    "observed_history": "[1995-01-01T00:00:00 TO 1999-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.dhs-subnational-data-for-kazakhstan",
+    "title": "Kazakhstan - Subnational Demographic and Health Data",
+    "names": {
+      "en": "Kazakhstan - Subnational Demographic and Health Data"
+    },
+    "category": "health",
+    "source": "The DHS Program",
+    "url": "https://data.humdata.org/dataset/dhs-subnational-data-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Other",
+    "observed_history": "[1995-01-01T00:00:00 TO 1999-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.hdro-data-for-kazakhstan",
+    "title": "Kazakhstan - Human Development Indicators",
+    "names": {
+      "en": "Kazakhstan - Human Development Indicators"
+    },
+    "category": "infrastructure",
+    "source": "HDRO",
+    "url": "https://data.humdata.org/dataset/hdro-data-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+    "observed_history": "[1990-01-01T00:00:00 TO 2023-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "180"
+  },
+  {
+    "id": "hdx.hdx-hapi-kaz",
+    "title": "HDX HAPI Data for Kazakhstan",
+    "names": {
+      "en": "HDX HAPI Data for Kazakhstan"
+    },
+    "category": "humanitarian",
+    "source": "Armed Conflict Location & Event Data Project (ACLED), INFORM, OCHA Financial Tracking System (FTS), Oxford Poverty & Human Development Initiative, UNFPA, UNHCR - The UN Refugee Agency, WFP - World Food Programme",
+    "url": "https://data.humdata.org/dataset/hdx-hapi-kaz",
+    "format": "CSV",
+    "terms": "Other",
+    "observed_history": "[2001-01-01T00:00:00 TO 2026-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "1"
+  },
+  {
+    "id": "hdx.hotosm_kaz_airports",
+    "title": "Airports of Kazakhstan",
+    "names": {
+      "en": "Airports of Kazakhstan"
+    },
+    "category": "transport",
+    "source": "OpenStreetMap contributors",
+    "url": "https://data.humdata.org/dataset/hotosm_kaz_airports",
+    "format": "GeoJSON, GeoParquet, Geopackage, HTML, JSON, KML, PMTiles, SHP",
+    "terms": "Open Database License (ODC-ODbL)",
+    "observed_history": "[2026-10-12T00:00:00 TO 2026-10-12T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.hotosm_kaz_buildings",
+    "title": "Buildings of Kazakhstan",
+    "names": {
+      "en": "Buildings of Kazakhstan"
+    },
+    "category": "infrastructure",
+    "source": "OpenStreetMap contributors",
+    "url": "https://data.humdata.org/dataset/hotosm_kaz_buildings",
+    "format": "GeoParquet, Geopackage, HTML, JSON, PMTiles, SHP",
+    "terms": "Open Database License (ODC-ODbL)",
+    "observed_history": "[2026-10-12T00:00:00 TO 2026-10-12T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.hotosm_kaz_cultural_places",
+    "title": "Cultural Places of Kazakhstan",
+    "names": {
+      "en": "Cultural Places of Kazakhstan"
+    },
+    "category": "geography",
+    "source": "OpenStreetMap contributors",
+    "url": "https://data.humdata.org/dataset/hotosm_kaz_cultural_places",
+    "format": "GeoJSON, GeoParquet, Geopackage, HTML, JSON, KML, PMTiles, SHP",
+    "terms": "Open Database License (ODC-ODbL)",
+    "observed_history": "[2026-10-12T00:00:00 TO 2026-10-12T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.hotosm_kaz_education_facilities",
+    "title": "Education Facilities of Kazakhstan",
+    "names": {
+      "en": "Education Facilities of Kazakhstan"
+    },
+    "category": "education",
+    "source": "OpenStreetMap contributors",
+    "url": "https://data.humdata.org/dataset/hotosm_kaz_education_facilities",
+    "format": "GeoJSON, GeoParquet, Geopackage, HTML, JSON, KML, PMTiles, SHP",
+    "terms": "Open Database License (ODC-ODbL)",
+    "observed_history": "[2026-10-12T00:00:00 TO 2026-10-12T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.hotosm_kaz_financial_services",
+    "title": "Financial Services of Kazakhstan",
+    "names": {
+      "en": "Financial Services of Kazakhstan"
+    },
+    "category": "finance",
+    "source": "OpenStreetMap contributors",
+    "url": "https://data.humdata.org/dataset/hotosm_kaz_financial_services",
+    "format": "GeoJSON, GeoParquet, Geopackage, HTML, JSON, KML, PMTiles, SHP",
+    "terms": "Open Database License (ODC-ODbL)",
+    "observed_history": "[2026-10-12T00:00:00 TO 2026-10-12T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.hotosm_kaz_health_facilities",
+    "title": "Health Facilities of Kazakhstan",
+    "names": {
+      "en": "Health Facilities of Kazakhstan"
+    },
+    "category": "health",
+    "source": "OpenStreetMap contributors",
+    "url": "https://data.humdata.org/dataset/hotosm_kaz_health_facilities",
+    "format": "GeoJSON, GeoParquet, Geopackage, HTML, JSON, KML, PMTiles, SHP",
+    "terms": "Open Database License (ODC-ODbL)",
+    "observed_history": "[2026-10-12T00:00:00 TO 2026-10-12T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.hotosm_kaz_points_of_interest",
+    "title": "Points of Interest of Kazakhstan",
+    "names": {
+      "en": "Points of Interest of Kazakhstan"
+    },
+    "category": "humanitarian",
+    "source": "OpenStreetMap contributors",
+    "url": "https://data.humdata.org/dataset/hotosm_kaz_points_of_interest",
+    "format": "GeoJSON, GeoParquet, Geopackage, HTML, JSON, KML, PMTiles, SHP",
+    "terms": "Open Database License (ODC-ODbL)",
+    "observed_history": "[2026-10-12T00:00:00 TO 2026-10-12T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.hotosm_kaz_populated_places",
+    "title": "Populated Places of Kazakhstan",
+    "names": {
+      "en": "Populated Places of Kazakhstan"
+    },
+    "category": "geography",
+    "source": "OpenStreetMap contributors",
+    "url": "https://data.humdata.org/dataset/hotosm_kaz_populated_places",
+    "format": "GeoJSON, GeoParquet, Geopackage, HTML, JSON, KML, PMTiles, SHP",
+    "terms": "Open Database License (ODC-ODbL)",
+    "observed_history": "[2026-10-12T00:00:00 TO 2026-10-12T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.hotosm_kaz_railways",
+    "title": "Railways of Kazakhstan",
+    "names": {
+      "en": "Railways of Kazakhstan"
+    },
+    "category": "transport",
+    "source": "OpenStreetMap contributors",
+    "url": "https://data.humdata.org/dataset/hotosm_kaz_railways",
+    "format": "GeoJSON, GeoParquet, Geopackage, HTML, JSON, KML, PMTiles, SHP",
+    "terms": "Open Database License (ODC-ODbL)",
+    "observed_history": "[2026-10-12T00:00:00 TO 2026-10-12T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.hotosm_kaz_roads",
+    "title": "Roads of Kazakhstan",
+    "names": {
+      "en": "Roads of Kazakhstan"
+    },
+    "category": "transport",
+    "source": "OpenStreetMap contributors",
+    "url": "https://data.humdata.org/dataset/hotosm_kaz_roads",
+    "format": "GeoParquet, Geopackage, HTML, JSON, PMTiles, SHP",
+    "terms": "Open Database License (ODC-ODbL)",
+    "observed_history": "[2026-10-12T00:00:00 TO 2026-10-12T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.hotosm_kaz_sea_ports",
+    "title": "Sea Ports of Kazakhstan",
+    "names": {
+      "en": "Sea Ports of Kazakhstan"
+    },
+    "category": "transport",
+    "source": "OpenStreetMap contributors",
+    "url": "https://data.humdata.org/dataset/hotosm_kaz_sea_ports",
+    "format": "GeoJSON, GeoParquet, Geopackage, HTML, JSON, KML, PMTiles, SHP",
+    "terms": "Open Database License (ODC-ODbL)",
+    "observed_history": "[2026-10-12T00:00:00 TO 2026-10-12T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.hotosm_kaz_waterways",
+    "title": "Waterways of Kazakhstan",
+    "names": {
+      "en": "Waterways of Kazakhstan"
+    },
+    "category": "environment",
+    "source": "OpenStreetMap contributors",
+    "url": "https://data.humdata.org/dataset/hotosm_kaz_waterways",
+    "format": "GeoJSON, GeoParquet, Geopackage, HTML, JSON, KML, PMTiles, SHP",
+    "terms": "Open Database License (ODC-ODbL)",
+    "observed_history": "[2026-10-12T00:00:00 TO 2026-10-12T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.hydroatlas-kaz",
+    "title": "Kazakhstan - HydroATLAS Rivers, Lakes and Sub-Basins",
+    "names": {
+      "en": "Kazakhstan - HydroATLAS Rivers, Lakes and Sub-Basins"
+    },
+    "category": "environment",
+    "source": "HydroSHEDS",
+    "url": "https://data.humdata.org/dataset/hydroatlas-kaz",
+    "format": "Geopackage, PDF",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2000-01-01T00:00:00 TO 2019-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-2"
+  },
+  {
+    "id": "hdx.iati-kaz",
+    "title": "Kazakhstan - Current IATI Aid Activities",
+    "names": {
+      "en": "Kazakhstan - Current IATI Aid Activities"
+    },
+    "category": "humanitarian",
+    "source": "Various IATI reporting organisations",
+    "url": "https://data.humdata.org/dataset/iati-kaz",
+    "format": "CSV",
+    "terms": "Other",
+    "observed_history": "[1996-09-18T00:00:00 TO 2032-06-30T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-2"
+  },
+  {
+    "id": "hdx.idmc-idp-data-kaz",
+    "title": "Kazakhstan - Internal Displacements (New Displacements) – IDPs",
+    "names": {
+      "en": "Kazakhstan - Internal Displacements (New Displacements) – IDPs"
+    },
+    "category": "geography",
+    "source": "IDMC",
+    "url": "https://data.humdata.org/dataset/idmc-idp-data-kaz",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+    "observed_history": "[2010-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.ifrc-appeals-data-for-kazakhstan",
+    "title": "Kazakhstan - IFRC Appeals",
+    "names": {
+      "en": "Kazakhstan - IFRC Appeals"
+    },
+    "category": "humanitarian",
+    "source": "IFRC",
+    "url": "https://data.humdata.org/dataset/ifrc-appeals-data-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+    "observed_history": "[1997-01-01T00:00:00 TO 2028-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "7"
+  },
+  {
+    "id": "hdx.kaz-anomalies-fapar-viirs",
+    "title": "Kazakhstan: Copernicus Vegetation Index Anomaly (FAPAR Anomaly)",
+    "names": {
+      "en": "Kazakhstan: Copernicus Vegetation Index Anomaly (FAPAR Anomaly)"
+    },
+    "category": "environment",
+    "source": "European Commission, Joint Research Centre (JRC)",
+    "url": "https://data.humdata.org/dataset/kaz-anomalies-fapar-viirs",
+    "format": "GeoTIFF",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2012-01-21T00:00:00 TO 2026-12-10T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "30"
+  },
+  {
+    "id": "hdx.kaz-climate-trace",
+    "title": "Kazakhstan: Greenhouse Gas and Air Pollutant Emissions",
+    "names": {
+      "en": "Kazakhstan: Greenhouse Gas and Air Pollutant Emissions"
+    },
+    "category": "environment",
+    "source": "Climate TRACE",
+    "url": "https://data.humdata.org/dataset/kaz-climate-trace",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2024-01-01T00:00:00 TO 2026-09-30T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "30"
+  },
+  {
+    "id": "hdx.kaz-corruption-perceptions-index",
+    "title": "Kazakhstan - Corruption Perceptions Index",
+    "names": {
+      "en": "Kazakhstan - Corruption Perceptions Index"
+    },
+    "category": "humanitarian",
+    "source": "Transparency International",
+    "url": "https://data.humdata.org/dataset/kaz-corruption-perceptions-index",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2012-01-01T00:00:00 TO 2025-01-01T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.kaz-geoboundaries-subnational-administrative-boundaries",
+    "title": "Kazakhstan - geoBoundaries Subnational Administrative Boundaries",
+    "names": {
+      "en": "Kazakhstan - geoBoundaries Subnational Administrative Boundaries"
+    },
+    "category": "geography",
+    "source": "geoBoundaries, OpenStreetMap, Wambacher",
+    "url": "https://data.humdata.org/dataset/kaz-geoboundaries-subnational-administrative-boundaries",
+    "format": "GeoJSON, SHP, TopoJSON",
+    "terms": "Other",
+    "observed_history": "[2017-01-01T00:00:00 TO 2017-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-2"
+  },
+  {
+    "id": "hdx.kaz-ghsl",
+    "title": "Kazakhstan: Copernicus Global Human Settlement Layer (GHSL)",
+    "names": {
+      "en": "Kazakhstan: Copernicus Global Human Settlement Layer (GHSL)"
+    },
+    "category": "geography",
+    "source": "European Commission, Joint Research Centre (JRC)",
+    "url": "https://data.humdata.org/dataset/kaz-ghsl",
+    "format": "GeoTIFF",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2025-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.kaz-glide-events",
+    "title": "Kazakhstan - GLIDE Disaster Events",
+    "names": {
+      "en": "Kazakhstan - GLIDE Disaster Events"
+    },
+    "category": "humanitarian",
+    "source": "GLIDE Initiative",
+    "url": "https://data.humdata.org/dataset/kaz-glide-events",
+    "format": "CSV, GeoJSON",
+    "terms": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+    "observed_history": "[2000-01-01T00:00:00 TO 2026-07-16T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-2"
+  },
+  {
+    "id": "hdx.kaz-ibtracs-tropical-storm-tracks",
+    "title": "Kazakhstan: IBTrACS Storm Tracks",
+    "names": {
+      "en": "Kazakhstan: IBTrACS Storm Tracks"
+    },
+    "category": "environment",
+    "source": "National Oceanic and Atmospheric Administration (NOAA) / National Centers for Environmental Information (NCEI)",
+    "url": "https://data.humdata.org/dataset/kaz-ibtracs-tropical-storm-tracks",
+    "format": "CSV, GeoJSON",
+    "terms": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+    "observed_history": "[1878-07-21T00:00:00 TO 2025-09-10T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-2"
+  },
+  {
+    "id": "hdx.kaz-key-indicators",
+    "title": "Kazakhstan - Key Indicators",
+    "names": {
+      "en": "Kazakhstan - Key Indicators"
+    },
+    "category": "humanitarian",
+    "source": "Asian Development Bank: Key Indicators Database Online (https://kidb.adb.org)",
+    "url": "https://data.humdata.org/dataset/kaz-key-indicators",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2024-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.kaz-mpi",
+    "title": "Kazakhstan Global Multidimensional Poverty Index (Global MPI)",
+    "names": {
+      "en": "Kazakhstan Global Multidimensional Poverty Index (Global MPI)"
+    },
+    "category": "economy",
+    "source": "Oxford Poverty and Human Development Initiative (OPHI), University of Oxford",
+    "url": "https://data.humdata.org/dataset/kaz-mpi",
+    "format": "CSV",
+    "terms": "Public Domain / No restrictions (CC0)",
+    "observed_history": "[2010-01-01T00:00:00 TO 2024-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-2"
+  },
+  {
+    "id": "hdx.kaz-ndvi-subnational",
+    "title": "Kazakhstan: NDVI at Subnational Level",
+    "names": {
+      "en": "Kazakhstan: NDVI at Subnational Level"
+    },
+    "category": "humanitarian",
+    "source": "National Aeronautics and Space Administration (NASA) & WFP",
+    "url": "https://data.humdata.org/dataset/kaz-ndvi-subnational",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2002-07-01T00:00:00 TO 2026-12-10T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "30"
+  },
+  {
+    "id": "hdx.kaz-rainfall-subnational",
+    "title": "Kazakhstan: Rainfall Indicators at Subnational Level",
+    "names": {
+      "en": "Kazakhstan: Rainfall Indicators at Subnational Level"
+    },
+    "category": "environment",
+    "source": "Climate Hazards Center UC Santa Barbara & WFP",
+    "url": "https://data.humdata.org/dataset/kaz-rainfall-subnational",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1981-01-01T00:00:00 TO 2026-12-10T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "14"
+  },
+  {
+    "id": "hdx.kaz-requirements-and-funding-data",
+    "title": "Kazakhstan - Requirements and Funding Data",
+    "names": {
+      "en": "Kazakhstan - Requirements and Funding Data"
+    },
+    "category": "finance",
+    "source": "OCHA Financial Tracking Service",
+    "url": "https://data.humdata.org/dataset/kaz-requirements-and-funding-data",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+    "observed_history": "[2001-01-01T00:00:00 TO 2026-12-25T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "1"
+  },
+  {
+    "id": "hdx.kaz-views-conflict-forecasts",
+    "title": "Kazakhstan - VIEWS conflict forecasts",
+    "names": {
+      "en": "Kazakhstan - VIEWS conflict forecasts"
+    },
+    "category": "humanitarian",
+    "source": "Violence & Impacts Early-Warning System",
+    "url": "https://data.humdata.org/dataset/kaz-views-conflict-forecasts",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution Share-Alike (CC BY-SA)",
+    "observed_history": "[2026-11-01T00:00:00 TO 2029-10-01T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "30"
+  },
+  {
+    "id": "hdx.kazakhstan---risk-assessment-indicators",
+    "title": "Kazakhstan - Risk Assessment Indicators",
+    "names": {
+      "en": "Kazakhstan - Risk Assessment Indicators"
+    },
+    "category": "humanitarian",
+    "source": "Multiple sources",
+    "url": "https://data.humdata.org/dataset/kazakhstan---risk-assessment-indicators",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution Share-Alike (CC BY-SA)",
+    "observed_history": "[2026-02-26T00:00:00 TO 2026-08-27T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "180"
+  },
+  {
+    "id": "hdx.kazakhstan-accessibility-indicators",
+    "title": "Kazakhstan - Accessibility Indicators",
+    "names": {
+      "en": "Kazakhstan - Accessibility Indicators"
+    },
+    "category": "infrastructure",
+    "source": "HeiGIT",
+    "url": "https://data.humdata.org/dataset/kazakhstan-accessibility-indicators",
+    "format": "CSV, Geopackage",
+    "terms": "Creative Commons Attribution Share-Alike (CC BY-SA)",
+    "observed_history": "[2026-02-25T18:29:19 TO 2026-02-25T18:29:19]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "180"
+  },
+  {
+    "id": "hdx.kazakhstan-acled-conflict-data",
+    "title": "Kazakhstan - Conflict Events",
+    "names": {
+      "en": "Kazakhstan - Conflict Events"
+    },
+    "category": "humanitarian",
+    "source": "Armed Conflict Location & Event Data Project (ACLED)",
+    "url": "https://data.humdata.org/dataset/kazakhstan-acled-conflict-data",
+    "format": "XLSX",
+    "terms": "Other",
+    "observed_history": "[2018-01-01T00:00:00 TO 2026-12-18T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "7"
+  },
+  {
+    "id": "hdx.kazakhstan-coronavirus-covid-19-subnational-cases",
+    "title": "Kazakhstan: Coronavirus (COVID-19) Subnational Cases",
+    "names": {
+      "en": "Kazakhstan: Coronavirus (COVID-19) Subnational Cases"
+    },
+    "category": "health",
+    "source": "Ministry of Healthcare",
+    "url": "https://data.humdata.org/dataset/kazakhstan-coronavirus-covid-19-subnational-cases",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2020-03-13T00:00:00 TO 2023-04-03T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-1"
+  },
+  {
+    "id": "hdx.kazakhstan-daily-port-activity-data-and-shipment-estimates",
+    "title": "Kazakhstan: Daily Port Activity Data and Shipment Estimates",
+    "names": {
+      "en": "Kazakhstan: Daily Port Activity Data and Shipment Estimates"
+    },
+    "category": "transport",
+    "source": "UN Global Platform; IMF PortWatch",
+    "url": "https://data.humdata.org/dataset/kazakhstan-daily-port-activity-data-and-shipment-estimates",
+    "format": "CSV",
+    "terms": "Other",
+    "observed_history": "[2019-01-01T00:00:00 TO 2026-12-18T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "7"
+  },
+  {
+    "id": "hdx.kazakhstan-data-baseline-assessment-iom-dtm",
+    "title": "Kazakhstan - Baseline Mobility Assessment [IOM DTM]",
+    "names": {
+      "en": "Kazakhstan - Baseline Mobility Assessment [IOM DTM]"
+    },
+    "category": "humanitarian",
+    "source": "International Organization for Migration (IOM)",
+    "url": "https://data.humdata.org/dataset/kazakhstan-data-baseline-assessment-iom-dtm",
+    "format": "XLSX",
+    "terms": "Other",
+    "observed_history": "[2023-10-10T00:00:00 TO 2025-07-18T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-2"
+  },
+  {
+    "id": "hdx.kazakhstan-gcf-funded-activities",
+    "title": "Kazakhstan - GCF Funded Activities",
+    "names": {
+      "en": "Kazakhstan - GCF Funded Activities"
+    },
+    "category": "humanitarian",
+    "source": "Multiple sources",
+    "url": "https://data.humdata.org/dataset/kazakhstan-gcf-funded-activities",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2017-10-02T00:00:00 TO 2026-03-28T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "120"
+  },
+  {
+    "id": "hdx.kazakhstan-healthsites",
+    "title": "Kazakhstan Healthsites",
+    "names": {
+      "en": "Kazakhstan Healthsites"
+    },
+    "category": "health",
+    "source": "OpenStreetMap contributors",
+    "url": "https://data.humdata.org/dataset/kazakhstan-healthsites",
+    "format": "CSV, GeoJSON, SHP",
+    "terms": "ODbL",
+    "observed_history": "[2009-07-13T00:00:00 TO 2026-09-29T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "90"
+  },
+  {
+    "id": "hdx.kazakhstan-high-resolution-population-density-maps-demographic-estimates",
+    "title": "Kazakhstan: High Resolution Population Density Maps + Demographic Estimates",
+    "names": {
+      "en": "Kazakhstan: High Resolution Population Density Maps + Demographic Estimates"
+    },
+    "category": "demography",
+    "source": "Facebook",
+    "url": "https://data.humdata.org/dataset/kazakhstan-high-resolution-population-density-maps-demographic-estimates",
+    "format": "CSV, GeoTIFF",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2019-06-19T00:00:00 TO 2019-06-21T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-1"
+  },
+  {
+    "id": "hdx.kazakhstan-planet-road-surface-data",
+    "title": "Kazakhstan: Planet Road Surface, Width, and Passability Data",
+    "names": {
+      "en": "Kazakhstan: Planet Road Surface, Width, and Passability Data"
+    },
+    "category": "transport",
+    "source": "HeiGIT",
+    "url": "https://data.humdata.org/dataset/kazakhstan-planet-road-surface-data",
+    "format": "GeoJSON, Geopackage",
+    "terms": "Other",
+    "observed_history": "[2020-06-01T00:00:00 TO 2024-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.kazakhstan-road-surface-data",
+    "title": "Kazakhstan: Road Surface Data",
+    "names": {
+      "en": "Kazakhstan: Road Surface Data"
+    },
+    "category": "transport",
+    "source": "HeiGIT",
+    "url": "https://data.humdata.org/dataset/kazakhstan-road-surface-data",
+    "format": "GeoJSON, Geopackage",
+    "terms": "odc-odbl",
+    "observed_history": "[2024-11-07T00:00:00 TO 2024-11-07T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "180"
+  },
+  {
+    "id": "hdx.kontur-boundaries-kazakhstan",
+    "title": "Kazakhstan: Administrative Division with Aggregated Population",
+    "names": {
+      "en": "Kazakhstan: Administrative Division with Aggregated Population"
+    },
+    "category": "geography",
+    "source": "Kontur",
+    "url": "https://data.humdata.org/dataset/kontur-boundaries-kazakhstan",
+    "format": "Geopackage",
+    "terms": "Open Database License (ODC-ODbL)",
+    "observed_history": "[2022-04-07T00:00:00 TO 2026-12-01T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-2"
+  },
+  {
+    "id": "hdx.kontur-population-kazakhstan",
+    "title": "Kazakhstan: Population Density for 400m H3 Hexagons",
+    "names": {
+      "en": "Kazakhstan: Population Density for 400m H3 Hexagons"
+    },
+    "category": "demography",
+    "source": "kontur",
+    "url": "https://data.humdata.org/dataset/kontur-population-kazakhstan",
+    "format": "Geopackage",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2023-07-10T00:00:00 TO 2026-12-01T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-2"
+  },
+  {
+    "id": "hdx.ourairports-kaz",
+    "title": "Airports in Kazakhstan",
+    "names": {
+      "en": "Airports in Kazakhstan"
+    },
+    "category": "transport",
+    "source": "OurAirports.com community web site.",
+    "url": "https://data.humdata.org/dataset/ourairports-kaz",
+    "format": "CSV",
+    "terms": "Public Domain",
+    "observed_history": "[2008-01-01T00:00:00 TO *]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "0"
+  },
+  {
+    "id": "hdx.unep_wdpca_kaz",
+    "title": "Protected and Conserved Areas (WDPCA) in Kazakhstan",
+    "names": {
+      "en": "Protected and Conserved Areas (WDPCA) in Kazakhstan"
+    },
+    "category": "environment",
+    "source": "UNEP-WCMC, IUCN",
+    "url": "https://data.humdata.org/dataset/unep_wdpca_kaz",
+    "format": "CSV, GeoJSON, Geopackage, Geoservice",
+    "terms": "Other",
+    "observed_history": "[1926-01-01T00:00:00 TO 2018-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "30"
+  },
+  {
+    "id": "hdx.unesco-data-for-kazakhstan",
+    "title": "Kazakhstan - Education Indicators",
+    "names": {
+      "en": "Kazakhstan - Education Indicators"
+    },
+    "category": "education",
+    "source": "UNESCO Institute for Statistics (UIS)",
+    "url": "https://data.humdata.org/dataset/unesco-data-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+    "observed_history": "[1970-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-1"
+  },
+  {
+    "id": "hdx.unhcr-kaz-2021-cbi-pdm",
+    "title": "Kazakhstan - Post-Distribution Monitoring of Cash-Based Intervention, March 2021",
+    "names": {
+      "en": "Kazakhstan - Post-Distribution Monitoring of Cash-Based Intervention, March 2021"
+    },
+    "category": "humanitarian",
+    "source": "UNHCR",
+    "url": "https://data.humdata.org/dataset/unhcr-kaz-2021-cbi-pdm",
+    "format": "PDF, Web App",
+    "terms": "Other",
+    "observed_history": "[2021-01-25T00:00:00 TO 2021-03-09T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-1"
+  },
+  {
+    "id": "hdx.unhcr-kaz-2022-cbi-pdm-anon-data-v2-1",
+    "title": "Kazakhstan - Post-Distribution Monitoring of Cash-Based Intervention 2022",
+    "names": {
+      "en": "Kazakhstan - Post-Distribution Monitoring of Cash-Based Intervention 2022"
+    },
+    "category": "humanitarian",
+    "source": "UNHCR",
+    "url": "https://data.humdata.org/dataset/unhcr-kaz-2022-cbi-pdm-anon-data-v2-1",
+    "format": "PDF, Web App",
+    "terms": "Other",
+    "observed_history": "[2022-09-07T00:00:00 TO 2022-10-24T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-1"
+  },
+  {
+    "id": "hdx.unhcr-kaz-2022-rms-anon-data-v2-1",
+    "title": "Kazakhstan - Results Monitoring Survey, 2022",
+    "names": {
+      "en": "Kazakhstan - Results Monitoring Survey, 2022"
+    },
+    "category": "humanitarian",
+    "source": "UNHCR",
+    "url": "https://data.humdata.org/dataset/unhcr-kaz-2022-rms-anon-data-v2-1",
+    "format": "PDF, Web App",
+    "terms": "Other",
+    "observed_history": "[2023-01-23T00:00:00 TO 2023-02-28T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-1"
+  },
+  {
+    "id": "hdx.unhcr-kaz-2023-cbi-pdm-anon-data-v2-1",
+    "title": "Kazakhstan - Post-Distribution Monitoring of Cash-Based Intervention 2023",
+    "names": {
+      "en": "Kazakhstan - Post-Distribution Monitoring of Cash-Based Intervention 2023"
+    },
+    "category": "humanitarian",
+    "source": "UNHCR",
+    "url": "https://data.humdata.org/dataset/unhcr-kaz-2023-cbi-pdm-anon-data-v2-1",
+    "format": "PDF, Web App",
+    "terms": "Other",
+    "observed_history": "[2023-09-26T00:00:00 TO 2023-11-20T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-1"
+  },
+  {
+    "id": "hdx.unhcr-kaz-2023-rms-v2-1",
+    "title": "Kazakhstan - Results Monitoring Survey, 2023",
+    "names": {
+      "en": "Kazakhstan - Results Monitoring Survey, 2023"
+    },
+    "category": "humanitarian",
+    "source": "UNHCR",
+    "url": "https://data.humdata.org/dataset/unhcr-kaz-2023-rms-v2-1",
+    "format": "PDF, Web App",
+    "terms": "Other",
+    "observed_history": "[2023-01-23T00:00:00 TO 2023-02-28T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "-1"
+  },
+  {
+    "id": "hdx.unhcr-population-data-for-kaz",
+    "title": "Kazakhstan - Data on forcibly displaced populations and stateless persons",
+    "names": {
+      "en": "Kazakhstan - Data on forcibly displaced populations and stateless persons"
+    },
+    "category": "geography",
+    "source": "UNHCR",
+    "url": "https://data.humdata.org/dataset/unhcr-population-data-for-kaz",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+    "observed_history": "[1993-01-01T00:00:00 TO 2026-06-30T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.wfp-food-prices-for-kazakhstan",
+    "title": "Kazakhstan - Food Prices",
+    "names": {
+      "en": "Kazakhstan - Food Prices"
+    },
+    "category": "economy",
+    "source": "FPMA, Ministry of National Economy of the Republic of Kazakhstan - Committee on Statistics via FAO: GIEWS",
+    "url": "https://data.humdata.org/dataset/wfp-food-prices-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)",
+    "observed_history": "[2005-11-15T00:00:00 TO 2020-11-15T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "30"
+  },
+  {
+    "id": "hdx.who-data-for-kaz",
+    "title": "Kazakhstan - Health Indicators",
+    "names": {
+      "en": "Kazakhstan - Health Indicators"
+    },
+    "category": "health",
+    "source": "World Health Organization",
+    "url": "https://data.humdata.org/dataset/who-data-for-kaz",
+    "format": "CSV",
+    "terms": "Other",
+    "observed_history": "[1971-01-01T00:00:00 TO 2030-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "30"
+  },
+  {
+    "id": "hdx.whosonfirst-data-admin-kaz",
+    "title": "Kazakhstan: WOF Administrative Subdivisions and Human Settlements",
+    "names": {
+      "en": "Kazakhstan: WOF Administrative Subdivisions and Human Settlements"
+    },
+    "category": "geography",
+    "source": "Multiple sources",
+    "url": "https://data.humdata.org/dataset/whosonfirst-data-admin-kaz",
+    "format": "SHP",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2015-08-18T00:00:00 TO 2024-03-05T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-agriculture-and-rural-development-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Agriculture and Rural Development",
+    "names": {
+      "en": "Kazakhstan - Agriculture and Rural Development"
+    },
+    "category": "infrastructure",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-agriculture-and-rural-development-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1960-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-aid-effectiveness-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Aid Effectiveness",
+    "names": {
+      "en": "Kazakhstan - Aid Effectiveness"
+    },
+    "category": "humanitarian",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-aid-effectiveness-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1960-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-climate-change-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Climate Change",
+    "names": {
+      "en": "Kazakhstan - Climate Change"
+    },
+    "category": "environment",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-climate-change-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1960-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-combined-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Economic, Social, Environmental, Health, Education, Development and Energy",
+    "names": {
+      "en": "Kazakhstan - Economic, Social, Environmental, Health, Education, Development and Energy"
+    },
+    "category": "health",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-combined-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1960-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-economy-and-growth-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Economy and Growth",
+    "names": {
+      "en": "Kazakhstan - Economy and Growth"
+    },
+    "category": "economy",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-economy-and-growth-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1970-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-education-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Education",
+    "names": {
+      "en": "Kazakhstan - Education"
+    },
+    "category": "education",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-education-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1960-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-energy-and-mining-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Energy and Mining",
+    "names": {
+      "en": "Kazakhstan - Energy and Mining"
+    },
+    "category": "energy",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-energy-and-mining-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1970-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-environment-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Environment",
+    "names": {
+      "en": "Kazakhstan - Environment"
+    },
+    "category": "humanitarian",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-environment-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1961-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-external-debt-indicators-for-kazakhstan",
+    "title": "Kazakhstan - External Debt",
+    "names": {
+      "en": "Kazakhstan - External Debt"
+    },
+    "category": "finance",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-external-debt-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1991-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-financial-sector-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Financial Sector",
+    "names": {
+      "en": "Kazakhstan - Financial Sector"
+    },
+    "category": "finance",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-financial-sector-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1960-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-gender-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Gender",
+    "names": {
+      "en": "Kazakhstan - Gender"
+    },
+    "category": "demography",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-gender-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1960-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-health-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Health",
+    "names": {
+      "en": "Kazakhstan - Health"
+    },
+    "category": "health",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-health-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1960-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-infrastructure-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Infrastructure",
+    "names": {
+      "en": "Kazakhstan - Infrastructure"
+    },
+    "category": "infrastructure",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-infrastructure-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1960-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-poverty-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Poverty",
+    "names": {
+      "en": "Kazakhstan - Poverty"
+    },
+    "category": "economy",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-poverty-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1993-01-01T00:00:00 TO 2024-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-private-sector-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Private Sector",
+    "names": {
+      "en": "Kazakhstan - Private Sector"
+    },
+    "category": "economy",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-private-sector-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1990-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-public-sector-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Public Sector",
+    "names": {
+      "en": "Kazakhstan - Public Sector"
+    },
+    "category": "economy",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-public-sector-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1990-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-science-and-technology-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Science and Technology",
+    "names": {
+      "en": "Kazakhstan - Science and Technology"
+    },
+    "category": "humanitarian",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-science-and-technology-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1992-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-social-development-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Social Development",
+    "names": {
+      "en": "Kazakhstan - Social Development"
+    },
+    "category": "infrastructure",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-social-development-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1960-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-social-protection-and-labor-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Social Protection and Labor",
+    "names": {
+      "en": "Kazakhstan - Social Protection and Labor"
+    },
+    "category": "social",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-social-protection-and-labor-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1990-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-trade-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Trade",
+    "names": {
+      "en": "Kazakhstan - Trade"
+    },
+    "category": "economy",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-trade-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1990-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.world-bank-urban-development-indicators-for-kazakhstan",
+    "title": "Kazakhstan - Urban Development",
+    "names": {
+      "en": "Kazakhstan - Urban Development"
+    },
+    "category": "infrastructure",
+    "source": "World Bank",
+    "url": "https://data.humdata.org/dataset/world-bank-urban-development-indicators-for-kazakhstan",
+    "format": "CSV",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[1960-01-01T00:00:00 TO 2025-12-31T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.worldpop-age-and-gender-structures-2015-2030-kaz",
+    "title": "Kazakhstan - Age and Gender Structures (2015-2030)",
+    "names": {
+      "en": "Kazakhstan - Age and Gender Structures (2015-2030)"
+    },
+    "category": "demography",
+    "source": "Multiple sources",
+    "url": "https://data.humdata.org/dataset/worldpop-age-and-gender-structures-2015-2030-kaz",
+    "format": "GeoTIFF",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2015-01-01T00:00:00 TO 2030-01-01T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  },
+  {
+    "id": "hdx.worldpop-population-counts-2015-2030-kaz",
+    "title": "Kazakhstan - Spatial Distribution of Population (2015-2030)",
+    "names": {
+      "en": "Kazakhstan - Spatial Distribution of Population (2015-2030)"
+    },
+    "category": "demography",
+    "source": "Multiple sources",
+    "url": "https://data.humdata.org/dataset/worldpop-population-counts-2015-2030-kaz",
+    "format": "GeoTIFF",
+    "terms": "Creative Commons Attribution International (CC BY)",
+    "observed_history": "[2015-01-01T00:00:00 TO 2030-01-01T23:59:59]",
+    "geography": "Kazakhstan, subnational",
+    "checked": "2026-12-27",
+    "refresh_code": "365"
+  }
+]

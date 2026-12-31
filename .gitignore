@@ -1,0 +1,17 @@
+.venv/
+.research/
+.uv-cache/
+.*_cache/
+__pycache__/
+*.pyc
+dist/
+.env*
+.coverage
+
+/local/
+/reports/
+*.sqlite*
+*.db
+*.parquet
+*.pem
+*.key

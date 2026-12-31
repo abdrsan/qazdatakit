@@ -1,0 +1,64 @@
+name: Data Refresh
+on:
+  schedule:
+    - cron: '17 4 * * *'
+    - cron: '37 5 * * 2'
+    - cron: '17 6 3 * *'
+    - cron: '37 7 5 1,4,7,10 *'
+  workflow_dispatch:
+    inputs:
+      cohort:
+        type: choice
+        options: [daily, weekly, monthly, quarterly, all]
+        default: daily
+permissions:
+  contents: read
+concurrency:
+  group: catalog-metadata
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.event.repository.private == false && github.event.repository.fork == false && vars.QDK_CHECKS == 'enabled' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: '0.14.0'
+          enable-cache: false
+      - run: uv sync --locked --no-dev --python 3.13
+      - name: Read previous public metadata when available
+        run: |
+          previous=$(git ls-remote --heads origin refs/heads/catalog-public)
+          if test -n "$previous"; then
+            git fetch --depth=1 origin refs/heads/catalog-public
+            mkdir site
+            git rev-parse FETCH_HEAD > baseline
+            git show FETCH_HEAD:catalog.json > site/catalog.json
+          fi
+      - name: Check due publishers
+        id: check
+        env:
+          COHORT: ${{ inputs.cohort || (github.event.schedule == '37 5 * * 2' && 'weekly') || (github.event.schedule == '17 6 3 * *' && 'monthly') || (github.event.schedule == '37 7 5 1,4,7,10 *' && 'quarterly') || 'daily' }}
+        run: |
+          set -o pipefail
+          .venv/bin/python scripts/build_catalog.py --output site --check "$COHORT" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Stage only metadata for an approved Pages deployment
+        if: always() && steps.check.outcome != 'skipped' && vars.QDK_CATALOG_PUBLISH == 'enabled'
+        env:
+          GH_TOKEN: ${{ secrets.QDK_CATALOG_TOKEN }}
+        run: |
+          set -eu
+          test -s site/index.html && test -s site/catalog.json
+          test -n "$GH_TOKEN"
+          gh auth setup-git
+          parent=$(cat baseline)
+          tree=$(for name in index.html catalog.json; do
+            printf '100644 blob %s\t%s\n' "$(git hash-object -w "site/$name")" "$name"
+          done | git mktree)
+          test "$tree" != "$(git rev-parse "$parent^{tree}")" || exit 0
+          commit=$(git -c user.name="QazDataKit contributors" -c user.email= commit-tree "$tree" -p "$parent" -m "Refresh catalog metadata")
+          git push origin "$commit:refs/heads/catalog-public"

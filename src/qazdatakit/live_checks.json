@@ -1,0 +1,1002 @@
+{
+  "population": {
+    "retrieved_utc": "2026-12-26T21:53:26.245511+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 66,
+    "first_numeric": "1960",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "inflation": {
+    "retrieved_utc": "2026-12-26T21:53:26.286218+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 32,
+    "first_numeric": "1994",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "regional_population": {
+    "retrieved_utc": "2026-12-26T21:53:27.206553+00:00",
+    "source_updated": null,
+    "rows": 26,
+    "numeric": 26,
+    "first_numeric": "2000",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "salary": {
+    "retrieved_utc": "2026-12-26T21:53:27.386069+00:00",
+    "source_updated": null,
+    "rows": 16,
+    "numeric": 16,
+    "first_numeric": "2010",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "population_recast": {
+    "retrieved_utc": "2026-12-26T21:53:27.560365+00:00",
+    "source_updated": null,
+    "rows": 18,
+    "numeric": 18,
+    "first_numeric": "2009",
+    "last_numeric": "2026",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "exchange_rates": {
+    "retrieved_utc": "2026-12-26T21:53:27.811456+00:00",
+    "source_updated": null,
+    "rows": 48,
+    "numeric": 48,
+    "first_numeric": "2026-12-27",
+    "last_numeric": "2026-12-27",
+    "request_count": 1,
+    "selection": "current quotes"
+  },
+  "economy.gdp": {
+    "retrieved_utc": "2026-12-26T21:53:27.855049+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 36,
+    "first_numeric": "1990",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "economy.gdp_growth": {
+    "retrieved_utc": "2026-12-26T21:53:27.898201+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 35,
+    "first_numeric": "1991",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "economy.gdp_per_capita": {
+    "retrieved_utc": "2026-12-26T21:53:27.950206+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 36,
+    "first_numeric": "1990",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "labor.unemployment": {
+    "retrieved_utc": "2026-12-26T21:53:27.996459+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 35,
+    "first_numeric": "1991",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "demography.life_expectancy": {
+    "retrieved_utc": "2026-12-26T21:53:28.056106+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 65,
+    "first_numeric": "1960",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "demography.birth_rate": {
+    "retrieved_utc": "2026-12-26T21:53:28.100889+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 65,
+    "first_numeric": "1960",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "demography.death_rate": {
+    "retrieved_utc": "2026-12-26T21:53:28.145529+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 65,
+    "first_numeric": "1960",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "demography.urban_share": {
+    "retrieved_utc": "2026-12-26T21:53:28.194574+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 66,
+    "first_numeric": "1960",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "demography.population_growth": {
+    "retrieved_utc": "2026-12-26T21:53:28.251422+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 65,
+    "first_numeric": "1961",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "digital.internet": {
+    "retrieved_utc": "2026-12-26T21:53:28.428398+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 32,
+    "first_numeric": "1990",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "health.expenditure": {
+    "retrieved_utc": "2026-12-26T21:53:28.480743+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 24,
+    "first_numeric": "2000",
+    "last_numeric": "2023",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "education.expenditure": {
+    "retrieved_utc": "2026-12-26T21:53:28.540178+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 28,
+    "first_numeric": "1995",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "demography.fertility": {
+    "retrieved_utc": "2026-12-26T21:53:28.599600+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 65,
+    "first_numeric": "1960",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "energy.electricity_access": {
+    "retrieved_utc": "2026-12-26T21:53:28.663233+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 30,
+    "first_numeric": "1995",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "health.infant_mortality": {
+    "retrieved_utc": "2026-12-26T21:53:28.717879+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 54,
+    "first_numeric": "1971",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "health.maternal_mortality": {
+    "retrieved_utc": "2026-12-26T21:53:28.776198+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 39,
+    "first_numeric": "1985",
+    "last_numeric": "2023",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "health.physicians": {
+    "retrieved_utc": "2026-12-26T21:53:28.824772+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 34,
+    "first_numeric": "1990",
+    "last_numeric": "2023",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "finance.tax_revenue": {
+    "retrieved_utc": "2026-12-26T21:53:28.875868+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 22,
+    "first_numeric": "1997",
+    "last_numeric": "2023",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "energy.renewables": {
+    "retrieved_utc": "2026-12-26T21:53:28.927750+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 32,
+    "first_numeric": "1990",
+    "last_numeric": "2021",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "infrastructure.water": {
+    "retrieved_utc": "2026-12-26T21:53:28.975605+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 25,
+    "first_numeric": "2000",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "infrastructure.sanitation": {
+    "retrieved_utc": "2026-12-26T21:53:29.026708+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 25,
+    "first_numeric": "2000",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "trade.exports": {
+    "retrieved_utc": "2026-12-26T21:53:29.075125+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "trade.imports": {
+    "retrieved_utc": "2026-12-26T21:53:29.126440+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "trade.share": {
+    "retrieved_utc": "2026-12-26T21:53:29.183474+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "economy.industry": {
+    "retrieved_utc": "2026-12-26T21:53:29.233442+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "economy.agriculture": {
+    "retrieved_utc": "2026-12-26T21:53:29.285887+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "economy.services": {
+    "retrieved_utc": "2026-12-26T21:53:29.336479+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "economy.fixed_capital": {
+    "retrieved_utc": "2026-12-26T21:53:29.389833+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "finance.fdi": {
+    "retrieved_utc": "2026-12-26T21:53:29.444713+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "finance.private_credit": {
+    "retrieved_utc": "2026-12-26T21:53:29.498682+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 11,
+    "first_numeric": "2015",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "finance.broad_money": {
+    "retrieved_utc": "2026-12-26T21:53:29.560154+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 33,
+    "first_numeric": "1993",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "labor.employment_ratio": {
+    "retrieved_utc": "2026-12-26T21:53:29.620221+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 35,
+    "first_numeric": "1991",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "labor.labor_force": {
+    "retrieved_utc": "2026-12-26T21:53:29.674636+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 36,
+    "first_numeric": "1990",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "labor.youth_unemployment": {
+    "retrieved_utc": "2026-12-26T21:53:29.733170+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 35,
+    "first_numeric": "1991",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "social.poverty": {
+    "retrieved_utc": "2026-12-26T21:53:29.789706+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 7,
+    "first_numeric": "2018",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "social.gini": {
+    "retrieved_utc": "2026-12-26T21:53:29.849387+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 23,
+    "first_numeric": "1993",
+    "last_numeric": "2021",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "demography.children": {
+    "retrieved_utc": "2026-12-26T21:53:29.907777+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 66,
+    "first_numeric": "1960",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "demography.seniors": {
+    "retrieved_utc": "2026-12-26T21:53:29.971067+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 66,
+    "first_numeric": "1960",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "demography.net_migration": {
+    "retrieved_utc": "2026-12-26T21:53:30.029918+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 66,
+    "first_numeric": "1960",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "transport.air_passengers": {
+    "retrieved_utc": "2026-12-26T21:53:30.086735+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 32,
+    "first_numeric": "1992",
+    "last_numeric": "2023",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "digital.mobile": {
+    "retrieved_utc": "2026-12-26T21:53:30.138313+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 54,
+    "first_numeric": "1960",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "environment.forest": {
+    "retrieved_utc": "2026-12-26T21:53:30.198633+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 33,
+    "first_numeric": "1992",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "agriculture.cereal_yield": {
+    "retrieved_utc": "2026-12-26T21:53:30.258981+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 33,
+    "first_numeric": "1992",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "environment.pm25": {
+    "retrieved_utc": "2026-12-26T21:53:30.319113+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 34,
+    "first_numeric": "1990",
+    "last_numeric": "2023",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "economy.real_gdp": {
+    "retrieved_utc": "2026-12-26T21:53:30.378008+00:00",
+    "source_updated": "2026-12-16",
+    "rows": 66,
+    "numeric": 36,
+    "first_numeric": "1990",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "finance.deposits": {
+    "retrieved_utc": "2026-12-26T21:53:30.578880+00:00",
+    "source_updated": null,
+    "rows": 252,
+    "numeric": 252,
+    "first_numeric": "2026-01-01",
+    "last_numeric": "2026-12-01",
+    "request_count": 1,
+    "selection": "all covered areas"
+  },
+  "housing.prices": {
+    "retrieved_utc": "2026-12-26T21:53:32.375825+00:00",
+    "source_updated": null,
+    "rows": 231,
+    "numeric": 231,
+    "first_numeric": "2026-01",
+    "last_numeric": "2026-11",
+    "request_count": 11,
+    "selection": "all covered areas"
+  },
+  "housing.rent": {
+    "retrieved_utc": "2026-12-26T21:53:32.375825+00:00",
+    "source_updated": null,
+    "rows": 231,
+    "numeric": 231,
+    "first_numeric": "2026-01",
+    "last_numeric": "2026-11",
+    "request_count": 11,
+    "selection": "all covered areas"
+  },
+  "housing.resale": {
+    "retrieved_utc": "2026-12-26T21:53:32.375825+00:00",
+    "source_updated": null,
+    "rows": 231,
+    "numeric": 231,
+    "first_numeric": "2026-01",
+    "last_numeric": "2026-11",
+    "request_count": 11,
+    "selection": "all covered areas"
+  },
+  "labor.employed": {
+    "retrieved_utc": "2026-12-26T21:53:32.711814+00:00",
+    "source_updated": "2026-03-30",
+    "rows": 550,
+    "numeric": 453,
+    "first_numeric": "2001",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "all covered areas"
+  },
+  "labor.employees": {
+    "retrieved_utc": "2026-12-26T21:53:32.829749+00:00",
+    "source_updated": "2026-03-30",
+    "rows": 550,
+    "numeric": 452,
+    "first_numeric": "2001",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "all covered areas"
+  },
+  "labor.inactive": {
+    "retrieved_utc": "2026-12-26T21:53:32.955064+00:00",
+    "source_updated": "2026-03-30",
+    "rows": 550,
+    "numeric": 453,
+    "first_numeric": "2001",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "all covered areas"
+  },
+  "labor.regional_force": {
+    "retrieved_utc": "2026-12-26T21:53:33.102030+00:00",
+    "source_updated": "2026-03-30",
+    "rows": 550,
+    "numeric": 453,
+    "first_numeric": "2001",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "all covered areas"
+  },
+  "labor.regional_unemployment": {
+    "retrieved_utc": "2026-12-26T21:53:33.264069+00:00",
+    "source_updated": "2026-03-30",
+    "rows": 550,
+    "numeric": 445,
+    "first_numeric": "2001",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "all covered areas"
+  },
+  "labor.regional_youth": {
+    "retrieved_utc": "2026-12-26T21:53:33.527828+00:00",
+    "source_updated": "2026-03-30",
+    "rows": 550,
+    "numeric": 453,
+    "first_numeric": "2001",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "all covered areas"
+  },
+  "labor.self_employed": {
+    "retrieved_utc": "2026-12-26T21:53:33.656238+00:00",
+    "source_updated": "2026-03-30",
+    "rows": 550,
+    "numeric": 453,
+    "first_numeric": "2001",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "all covered areas"
+  },
+  "labor.unemployed": {
+    "retrieved_utc": "2026-12-26T21:53:33.777139+00:00",
+    "source_updated": "2026-03-30",
+    "rows": 550,
+    "numeric": 453,
+    "first_numeric": "2001",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "all covered areas"
+  },
+  "energy.primary": {
+    "retrieved_utc": "2026-12-26T21:53:34.246118+00:00",
+    "source_updated": null,
+    "rows": 3,
+    "numeric": 3,
+    "first_numeric": "2015",
+    "last_numeric": "2022",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "energy.supply_per_capita": {
+    "retrieved_utc": "2026-12-26T21:53:34.246118+00:00",
+    "source_updated": null,
+    "rows": 3,
+    "numeric": 3,
+    "first_numeric": "2015",
+    "last_numeric": "2022",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "tourism.arrivals": {
+    "retrieved_utc": "2026-12-26T21:53:34.246118+00:00",
+    "source_updated": null,
+    "rows": 3,
+    "numeric": 3,
+    "first_numeric": "2015",
+    "last_numeric": "2022",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "environment.threatened": {
+    "retrieved_utc": "2026-12-26T21:53:34.246118+00:00",
+    "source_updated": null,
+    "rows": 3,
+    "numeric": 3,
+    "first_numeric": "2015",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "science.research_spending": {
+    "retrieved_utc": "2026-12-26T21:53:34.246118+00:00",
+    "source_updated": null,
+    "rows": 3,
+    "numeric": 3,
+    "first_numeric": "2015",
+    "last_numeric": "2022",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "environment.protected_sites": {
+    "retrieved_utc": "2026-12-26T21:53:34.246118+00:00",
+    "source_updated": null,
+    "rows": 3,
+    "numeric": 3,
+    "first_numeric": "2015",
+    "last_numeric": "2024",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "economy.weo_growth": {
+    "retrieved_utc": "2026-12-26T21:53:35.864202+00:00",
+    "source_updated": "2026-10-08",
+    "rows": 33,
+    "numeric": 33,
+    "first_numeric": "1993",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "economy.gdp_ppp": {
+    "retrieved_utc": "2026-12-26T21:53:37.334244+00:00",
+    "source_updated": "2026-10-08",
+    "rows": 34,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "economy.gdp_ppp_per_capita": {
+    "retrieved_utc": "2026-12-26T21:53:38.342309+00:00",
+    "source_updated": "2026-10-08",
+    "rows": 34,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "economy.world_share": {
+    "retrieved_utc": "2026-12-26T21:53:39.266596+00:00",
+    "source_updated": "2026-10-08",
+    "rows": 34,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "economy.ppp_rate": {
+    "retrieved_utc": "2026-12-26T21:53:40.002614+00:00",
+    "source_updated": "2026-10-08",
+    "rows": 34,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "economy.inflation_end": {
+    "retrieved_utc": "2026-12-26T21:53:40.694900+00:00",
+    "source_updated": "2026-10-08",
+    "rows": 33,
+    "numeric": 33,
+    "first_numeric": "1993",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "finance.current_account": {
+    "retrieved_utc": "2026-12-26T21:53:41.612488+00:00",
+    "source_updated": "2026-10-08",
+    "rows": 34,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "finance.current_account_gdp": {
+    "retrieved_utc": "2026-12-26T21:53:42.332113+00:00",
+    "source_updated": "2026-10-08",
+    "rows": 34,
+    "numeric": 34,
+    "first_numeric": "1992",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "finance.fiscal_balance": {
+    "retrieved_utc": "2026-12-26T21:53:43.243732+00:00",
+    "source_updated": "2026-10-08",
+    "rows": 24,
+    "numeric": 24,
+    "first_numeric": "2002",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "finance.government_debt": {
+    "retrieved_utc": "2026-12-26T21:53:44.125148+00:00",
+    "source_updated": "2026-10-08",
+    "rows": 24,
+    "numeric": 24,
+    "first_numeric": "2002",
+    "last_numeric": "2025",
+    "request_count": 1,
+    "selection": "national"
+  },
+  "energy.biofuel_electricity": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 26,
+    "first_numeric": "2000",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.coal_electricity": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 41,
+    "first_numeric": "1985",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.electricity_demand": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 26,
+    "first_numeric": "2000",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.electricity_demand_per_capita": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 26,
+    "first_numeric": "2000",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.electricity_generation": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 41,
+    "first_numeric": "1985",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.fossil_electricity": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 41,
+    "first_numeric": "1985",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.gas_electricity": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 41,
+    "first_numeric": "1985",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.greenhouse_gas_emissions": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 26,
+    "first_numeric": "2000",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.hydro_electricity": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 41,
+    "first_numeric": "1985",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.low_carbon_electricity": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 41,
+    "first_numeric": "1985",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.net_elec_imports": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 26,
+    "first_numeric": "2000",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.nuclear_electricity": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 40,
+    "first_numeric": "1985",
+    "last_numeric": "2024",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.oil_electricity": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 41,
+    "first_numeric": "1985",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.per_capita_electricity": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 41,
+    "first_numeric": "1985",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.renewables_electricity": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 41,
+    "first_numeric": "1985",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.solar_electricity": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 41,
+    "first_numeric": "1985",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.wind_electricity": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 41,
+    "first_numeric": "1985",
+    "last_numeric": "2025",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.coal_consumption": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 40,
+    "first_numeric": "1985",
+    "last_numeric": "2024",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.gas_consumption": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 40,
+    "first_numeric": "1985",
+    "last_numeric": "2024",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.oil_consumption": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 40,
+    "first_numeric": "1985",
+    "last_numeric": "2024",
+    "request_count": 2,
+    "selection": "national"
+  },
+  "energy.renewables_consumption": {
+    "retrieved_utc": "2026-12-26T21:53:45.223882+00:00",
+    "source_updated": null,
+    "rows": 41,
+    "numeric": 40,
+    "first_numeric": "1985",
+    "last_numeric": "2024",
+    "request_count": 2,
+    "selection": "national"
+  }
+}
