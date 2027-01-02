@@ -1,6 +1,6 @@
 # QazDataKit
 
-![Python](https://img.shields.io/badge/Python-3.11%2B-176a78) ![Stage](https://img.shields.io/badge/stage-alpha_candidate-d59620) ![Code](https://img.shields.io/badge/code-MIT-176a78)
+![Python](https://img.shields.io/badge/Python-3.11%2B-176a78) ![Stage](https://img.shields.io/badge/stage-public_alpha-d59620) ![Code](https://img.shields.io/badge/code-MIT-176a78)
 
 Find Kazakhstan data, compare cities and replay an analysis from a local archive. QazDataKit brings 100 series from six distributors to Python, the terminal and MCP. Inspect the original quote, unit, effective period and source request alongside each result.
 
@@ -20,10 +20,10 @@ After installation, run `qazdata refresh study.sqlite population --manifest firs
 
 ## Install
 
-Use Git and Python 3.11–3.14 in a fresh virtual environment. This command pins the public alpha candidate while release checks are pending.
+Use Git and Python 3.11–3.14 in a fresh virtual environment. This command installs the first public alpha from its Git tag.
 
 ```sh
-python -m pip install "qazdatakit[export,mcp] @ git+https://github.com/abdrsan/qazdatakit.git@7ff58441cad24f5f500f90cddbaaf123aa6ea5f9"
+python -m pip install "qazdatakit[export,mcp] @ git+https://github.com/abdrsan/qazdatakit.git@v0.1.0a1"
 qazdata search population
 ```
 
