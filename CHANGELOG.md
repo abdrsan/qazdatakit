@@ -2,6 +2,7 @@
 
 ## Unreleased · 0.1.0a2
 
+- Add CLI version reporting, usage hints and workbook destination checks before downloads.
 - Add exact-calendar metrics, regional rankings and an annual WDI workbook. MCP returns read-only report data.
 
 ## 0.1.0a1 · 2027-01-02 · Public Alpha

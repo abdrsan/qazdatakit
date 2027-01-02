@@ -204,3 +204,27 @@ def test_housing_monthly_ranks(monkeypatch):
         ["housing.rent", "housing.prices"], 2026, ["Астана", "Алматы"]
     )
     assert [r["housing.rent_rank"] for r in result["rows"]] == [1, 2, 2, 1]
+
+
+@pytest.mark.parametrize("suffix", ["", ".meta.json"])
+def test_report_rejects_existing_output_before_fetch(tmp_path, monkeypatch, suffix):
+    path = tmp_path / "report.xlsx"
+    existing = tmp_path / (path.name + suffix)
+    existing.write_text("keep")
+    monkeypatch.setattr(
+        Kazakhstan, "panel", lambda *a, **kw: pytest.fail("Unexpected download")
+    )
+    with Kazakhstan() as kz, pytest.raises(FileExistsError, match="new workbook"):
+        kz.economy_report(output=path)
+    assert existing.read_text() == "keep"
+
+
+def test_cli_version(qazdata_command):
+    import subprocess
+
+    from qazdatakit import __version__
+
+    assert (
+        subprocess.check_output([qazdata_command, "--version"], text=True).strip()
+        == f"QazDataKit {__version__}"
+    )

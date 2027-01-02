@@ -7,7 +7,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile, TemporaryDirectory
 from typing import Any
 
-from . import Atlas, DataError, Kazakhstan
+from . import Atlas, DataError, Kazakhstan, __version__
 from .analytics import METRICS
 from .citation import FORMATS
 from .output import export, read_csv_export, result
@@ -82,6 +82,9 @@ def main() -> int:
     )
     parser = argparse.ArgumentParser(
         description="Kazakhstan public data. JSON output except formatted citations."
+    )
+    parser.add_argument(
+        "--version", action="version", version=f"QazDataKit {__version__}"
     )
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("sources", help="list implemented datasets")
@@ -177,26 +180,54 @@ def main() -> int:
         help="Align BNS labour by region or housing by city",
     )
     analysis = commands.add_parser(
-        "analyze", help="Calculate a calendar metric on one series"
+        "analyze",
+        help="Calculate a calendar metric on one series",
+        description="Append a metric to annual or monthly observations. Missing reference periods stay null.",
+        epilog="Examples: qazdata analyze population yoy | qazdata analyze inflation pp | qazdata analyze population index --base 2015",
     )
     analysis.add_argument("dataset")
     analysis.add_argument("metric", choices=METRICS)
-    analysis.add_argument("--base")
-    analysis.add_argument("--periods", type=int, default=3)
+    analysis.add_argument(
+        "--base", help="YYYY or YYYY-MM. Required for index, optional for cagr."
+    )
+    analysis.add_argument(
+        "--periods",
+        type=int,
+        default=3,
+        help="Trailing moving_average window, 1 to 1200 (default 3)",
+    )
     regions = commands.add_parser(
         "compare-regions", help="Rank BNS labour regions or housing cities by period"
     )
-    regions.add_argument("year", type=int)
-    regions.add_argument("ids", nargs="+")
-    regions.add_argument("--region", action="append")
+    regions.add_argument(
+        "year", type=int, help="2001–2025 for labour or 2026 for housing"
+    )
+    regions.add_argument(
+        "ids",
+        nargs="+",
+        help="2 to 12 BNS labour indicators or city housing indicators",
+    )
+    regions.add_argument(
+        "--region",
+        action="append",
+        help="Repeat to rank only selected locations. Highest value ranks first.",
+    )
     for op in (analysis, regions):
         op.add_argument("--offset", type=int, default=0)
         op.add_argument("--output")
     report_cmd = commands.add_parser("report", help="Create an annual WDI workbook")
     report_cmd.add_argument("kind", choices=["economy"])
-    report_cmd.add_argument("--start", type=int, default=2015)
-    report_cmd.add_argument("--end", type=int)
-    report_cmd.add_argument("--output", required=True)
+    report_cmd.add_argument(
+        "--start", type=int, default=2015, help="First year (default 2015)"
+    )
+    report_cmd.add_argument(
+        "--end", type=int, help="Last year (default previous calendar year)"
+    )
+    report_cmd.add_argument(
+        "--output",
+        required=True,
+        help="New .xlsx file. A .meta.json sidecar is created alongside it.",
+    )
     for operation in (panel, change, analysis, regions, report_cmd):
         operation.add_argument(
             "--warehouse", help="Existing SQLite archive for offline replay"

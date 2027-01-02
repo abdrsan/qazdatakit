@@ -49,6 +49,7 @@ include = [
     "/docs/living.md",
     "/CITATION.cff",
     "/RELEASE_NOTES.md",
+    "/CHANGELOG.md",
     "/LICENSE",
     "/SOURCES.md",
     "/SECURITY.md",

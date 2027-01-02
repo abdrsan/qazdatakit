@@ -1,4 +1,16 @@
-# QazDataKit v0.1.0a1 · Public Alpha
+# Release notes
+
+## 0.1.0a2 · In development
+
+Available from [master](https://github.com/abdrsan/qazdatakit/tree/master). No release tag or published packages for this version. [Installation and examples](README.md#development-preview) · [Русский](README.ru.md#analytics) · [Changelog](CHANGELOG.md)
+
+- Use `qazdata --version` to check the CLI build. Archive version numbers refer to local data captures.
+- Calculate calendar changes, moving averages, indexes and compound growth with `analyze`.
+- Rank comparable BNS indicators with `compare-regions`. The existing `compare` command still requires private Atlas inputs.
+- Write a new local workbook and metadata file with `report economy`. Choose a different name for each run.
+- MCP adds `analyze_series`, `rank_regions` and `economy_report`. The MCP report returns data without writing files.
+
+## [v0.1.0a1 · Public Alpha · January 2, 2027](https://github.com/abdrsan/qazdatakit/releases/tag/v0.1.0a1)
 
 **Public Alpha — experimental software, not yet recommended for production use.**
 

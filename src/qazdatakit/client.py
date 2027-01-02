@@ -628,8 +628,17 @@ class Kazakhstan:
         """Annual WDI panel, optionally written to a new local workbook."""
         from .output import export
 
-        if output is not None and Path(output).suffix != ".xlsx":
-            raise ValueError("Use a new .xlsx path")
+        if output is not None:
+            target = Path(output)
+            if target.suffix != ".xlsx":
+                raise ValueError("Use a new .xlsx path")
+            for path in (target, Path(str(target) + ".meta.json")):
+                if path.exists() or path.is_symlink():
+                    raise FileExistsError(
+                        f"{path} already exists. Choose a new workbook name."
+                    )
+            if not target.parent.is_dir():
+                raise FileNotFoundError(f"Missing output directory: {target.parent}")
         frame = self.panel(
             list(ECONOMY),
             start,

@@ -12,9 +12,18 @@ OWID Energy uses a frozen historical release. Check the last year per series and
 
 Source availability and publication delays vary. A successful check can return old observations. KI-001 flags a discrepancy between the BNS national unemployment rate for 2019 and the underlying counts. Review [known issues](KNOWN_ISSUES.md) before analysis.
 
+## Choose a version
+
+|Version|What you get|
+|---|---|
+|[v0.1.0a1](https://github.com/abdrsan/qazdatakit/releases/tag/v0.1.0a1) · published pre-release|Search, fetch, refresh, archive replay, citations, exports and 17 default MCP tools.|
+|[0.1.0a2](#development-preview) · development branch|Also includes seven metrics, regional rankings, Excel reports and 20 default MCP tools in total.|
+
+Check either installation with `python -c "import qazdatakit as q; print(q.__version__)"`. Use one environment per version. For reproducibility, replace `master` in a development install with the full commit hash. The branch can change without a version bump.
+
 ## Quick start
 
-After installation, run `qazdata refresh study.sqlite population --manifest first.json`. Inspect `qazdata status population --warehouse study.sqlite` for numeric coverage and warnings. Use `qazdata cite population --warehouse study.sqlite --format apa` to credit the provider. Keep the SQLite file with your analysis.
+After [installation](#install), run `qazdata refresh study.sqlite population --manifest first.json`. Inspect `qazdata status population --warehouse study.sqlite` for numeric coverage and warnings. Use `qazdata cite population --warehouse study.sqlite --format apa` to credit the provider. Keep the SQLite file with your analysis.
 
 [Catalog](docs/catalog.md) · [Refresh, versioning and citations](docs/living.md) · [Release notes](RELEASE_NOTES.md)
 
@@ -175,12 +184,13 @@ print(atlas.district("751410000", 2024, 2026)["growth_pct"])
 
 The salary adjustment compounds annual national CPI from start + 1 through end. It cannot measure local living costs. Salary is the annual mean monthly nominal amount. Population compares January 1 endpoints. Check the 2018 and 2022 regional reforms and district boundary changes. Counts include both parent territories and parts. Never add all rows together.
 
-## Development preview · 0.1.0a2
+## Development preview
 
-These commands require the current checkout. The first tag v0.1.0a1 predates them. The workbook shows the last numeric year per indicator, two trend charts, annual values, sources and quality checks. Keep it and its metadata file private. See [formulas, ranking rules and Python examples](docs/api.md#analytics).
+Install 0.1.0a2 directly from GitHub with Git and Python 3.11–3.14. The workbook shows the last numeric year per indicator, two trend charts, annual values, sources and quality checks. Keep it and its metadata file private. See [formulas, ranking rules and Python examples](docs/api.md#analytics).
 
 ```sh
-python -m pip install -e ".[export,mcp]"
+python -m pip install --upgrade "qazdatakit[export,mcp] @ git+https://github.com/abdrsan/qazdatakit.git@master"
+qazdata --version
 qazdata analyze population yoy
 qazdata analyze inflation pp
 qazdata compare-regions 2025 labor.employed labor.regional_unemployment --region Astana --region Almaty

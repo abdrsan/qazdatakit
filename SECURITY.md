@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-During the `0.1.0a1` alpha only the latest released version receives fixes.
+During public alpha only the latest released version receives fixes.
 There is no back-port branch.
 
 ## Reporting a vulnerability
