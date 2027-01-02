@@ -309,6 +309,65 @@ def compare_regions(start: StrictInt, end: StrictInt) -> dict[str, Any]:
 
 
 @server.tool()
+def analyze_series(
+    dataset: str,
+    metric: str,
+    periods: StrictInt = 3,
+    base: str | None = None,
+    version: StrictInt | None = None,
+    offset: StrictInt = 0,
+) -> dict[str, Any]:
+    """Append yoy, mom, change, pp, moving_average, index or cagr. Use YYYY or YYYY-MM base. Missing exact periods stay null."""
+    if offset < 0:
+        raise ValueError("Expected offset >= 0")
+    with Kazakhstan(
+        retries=1, warehouse=_archive_path() if version is not None else None
+    ) as kz:
+        return _bounded(
+            result(
+                kz.analyze(
+                    dataset, metric, periods=periods, base=base, version=version
+                ),
+                offset=offset,
+            )
+        )
+
+
+@server.tool()
+def rank_regions(
+    indicators: list[str],
+    year: StrictInt,
+    regions: list[str] | None = None,
+    versions: dict[str, StrictInt] | None = None,
+) -> dict[str, Any]:
+    """Rank 2..12 BNS labour series or city housing series per period within a selection."""
+    with Kazakhstan(
+        retries=1, warehouse=_archive_path() if versions is not None else None
+    ) as kz:
+        return _bounded(
+            result(
+                kz.compare_regions(
+                    indicators, year, regions=regions, versions=versions
+                ),
+                limit=500,
+            )
+        )
+
+
+@server.tool()
+def economy_report(
+    start: StrictInt = 2015,
+    end: StrictInt | None = None,
+    versions: dict[str, StrictInt] | None = None,
+) -> dict[str, Any]:
+    """Return annual WDI report data and provenance. No filesystem writes."""
+    with Kazakhstan(
+        retries=1, warehouse=_archive_path() if versions is not None else None
+    ) as kz:
+        return _bounded(result(kz.economy_report(start, end, versions=versions)))
+
+
+@server.tool()
 def annual_panel(
     ids: list[str],
     start: StrictInt,

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased · 0.1.0a2
+
+- Add exact-calendar metrics, regional rankings and an annual WDI workbook. MCP returns read-only report data.
+
 ## 0.1.0a1 · 2027-01-02 · Public Alpha
 
 - Isolate live catalog test deadlines by publisher and pin pre-release installation to a public commit.

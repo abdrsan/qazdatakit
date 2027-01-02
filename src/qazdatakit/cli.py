@@ -8,6 +8,7 @@ from tempfile import NamedTemporaryFile, TemporaryDirectory
 from typing import Any
 
 from . import Atlas, DataError, Kazakhstan
+from .analytics import METRICS
 from .citation import FORMATS
 from .output import export, read_csv_export, result
 from .warehouse import VALUE_CHANGES
@@ -175,7 +176,28 @@ def main() -> int:
         action="store_true",
         help="Align BNS labour by region or housing by city",
     )
-    for operation in (panel, change):
+    analysis = commands.add_parser(
+        "analyze", help="Calculate a calendar metric on one series"
+    )
+    analysis.add_argument("dataset")
+    analysis.add_argument("metric", choices=METRICS)
+    analysis.add_argument("--base")
+    analysis.add_argument("--periods", type=int, default=3)
+    regions = commands.add_parser(
+        "compare-regions", help="Rank BNS labour regions or housing cities by period"
+    )
+    regions.add_argument("year", type=int)
+    regions.add_argument("ids", nargs="+")
+    regions.add_argument("--region", action="append")
+    for op in (analysis, regions):
+        op.add_argument("--offset", type=int, default=0)
+        op.add_argument("--output")
+    report_cmd = commands.add_parser("report", help="Create an annual WDI workbook")
+    report_cmd.add_argument("kind", choices=["economy"])
+    report_cmd.add_argument("--start", type=int, default=2015)
+    report_cmd.add_argument("--end", type=int)
+    report_cmd.add_argument("--output", required=True)
+    for operation in (panel, change, analysis, regions, report_cmd):
         operation.add_argument(
             "--warehouse", help="Existing SQLite archive for offline replay"
         )
@@ -260,6 +282,9 @@ def main() -> int:
         sync,
         commands.choices["health"],
         panel,
+        analysis,
+        regions,
+        report_cmd,
         change,
         commands.choices["fetch"],
         commands.choices["export"],
@@ -349,7 +374,14 @@ def main() -> int:
             options["snapshot"] = True
         if getattr(args, "quality", "warn") != "warn":
             options["quality"] = args.quality
-        if cmd in ("housing-change", "panel", "labour-check"):
+        if cmd in (
+            "housing-change",
+            "panel",
+            "labour-check",
+            "analyze",
+            "compare-regions",
+            "report",
+        ):
             if cmd != "labour-check" and (args.warehouse is None) != (
                 args.versions is None
             ):
@@ -360,7 +392,7 @@ def main() -> int:
                 versions = json.loads(args.versions, object_pairs_hook=_pins)
                 if not isinstance(versions, dict):
                     raise ValueError("Expected a JSON version map")
-            if cmd == "panel" and args.offset < 0:
+            if getattr(args, "offset", 0) < 0:
                 raise ValueError("Expected offset >= 0")
         with Kazakhstan(**options) as kz:
             if cmd == "labour-check":
@@ -372,6 +404,32 @@ def main() -> int:
                 if args.output:
                     export(df, args.output)
                 out = result(df)
+            elif cmd == "report":
+                df = kz.economy_report(
+                    args.start, args.end, output=args.output, versions=versions
+                )
+                out = {"file": args.output, "quality": kz.validate(df).model_dump()}
+            elif cmd in ("analyze", "compare-regions"):
+                if cmd == "analyze":
+                    if versions is not None and (
+                        set(versions) != {args.dataset}
+                        or type(versions[args.dataset]) is not int
+                    ):
+                        raise ValueError("Pin the requested dataset")
+                    df = kz.analyze(
+                        args.dataset,
+                        args.metric,
+                        base=args.base,
+                        periods=args.periods,
+                        version=versions[args.dataset] if versions else None,
+                    )
+                else:
+                    df = kz.compare_regions(
+                        args.ids, args.year, regions=args.region, versions=versions
+                    )
+                if args.output:
+                    export(df, args.output)
+                out = result(df, limit=500, offset=args.offset)
             elif cmd == "panel":
                 df = kz.panel(
                     args.ids,

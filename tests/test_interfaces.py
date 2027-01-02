@@ -58,9 +58,13 @@ def test_stdio(qazdata_command):
         async with stdio_client(params) as streams, ClientSession(*streams) as session:
             await session.initialize()
             tools = (await session.list_tools()).tools
-            assert len(tools) == 17 and {"dataset_status", "cite_dataset"} <= {
-                t.name for t in tools
-            }
+            assert len(tools) == 20 and {
+                "dataset_status",
+                "cite_dataset",
+                "economy_report",
+                "analyze_series",
+                "rank_regions",
+            } <= {t.name for t in tools}
             response = await session.call_tool(
                 "search_datasets", {"query": "inflation"}
             )

@@ -33,4 +33,6 @@ Use `archive_verify` to check the host archive without changes. Supply `dataset_
 
 In `archive_revisions`, use `value_change` to select `filled`, `cleared`, `revised`, `unchanged` or `unclassified` rows before pagination. See [value changes](catalog.md#which-values-changed) for definitions.
 
-The default server now lists 17 tools. Use `dataset_status` and `cite_dataset` with `{"dataset_id":"population"}` for offline catalog information. Add `"archived":true` for the latest saved version or supply the integer version returned by archive_history. Both require host opt-in for archive access. cite_dataset accepts the format names in the [citation guide](living.md). Refresh runs outside MCP through the CLI or SDK.
+The development server lists 20 tools. The v0.1.0a1 release lists 17. Use `dataset_status` and `cite_dataset` with `{"dataset_id":"population"}` for offline catalog information. Add `"archived":true` for the latest saved version or supply the integer version returned by archive_history. Both require host opt-in for archive access. cite_dataset accepts the format names in the [citation guide](living.md). Refresh runs outside MCP through the CLI or SDK.
+
+Development version 0.1.0a2 adds analyze_series, rank_regions and economy_report. See [metrics and examples](api.md#analytics). The report tool returns structured data only. Use the local CLI to create an Excel file. The existing compare_regions tool remains dedicated to the private Atlas snapshot.

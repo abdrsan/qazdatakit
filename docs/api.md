@@ -149,3 +149,39 @@ MCP pagination arguments `limit` and `offset` require JSON integers. Boolean val
 ## Living datasets
 
 See the [refresh and citation guide](living.md) for Kazakhstan.refresh, status, cite, pinned local DataFrames, revisions, failure handling and machine-readable manifests.
+
+## Analytics
+
+Development version 0.1.0a2 adds the following operations.
+
+```python
+from qazdatakit import Kazakhstan
+
+with Kazakhstan() as kz:
+    pop = kz.get("population", start=2015, end=2025)
+    print(kz.yoy(pop)[["date", "value", "yoy"]])
+    print(kz.cagr(pop, base="2015").tail())
+    print(kz.calculate(pop, "index", base="2015").tail())
+    print(kz.analyze("inflation", "pp").tail())
+    print(kz.compare_regions(
+        ["labor.employed", "labor.regional_unemployment"], 2025,
+        regions=["Астана", "Алматы", "Шымкент"]
+    ))
+    kz.economy_report(2015, 2025, output="economy.xlsx")
+```
+
+calculate(frame, metric) preserves observations and appends a nullable column named after the metric. analyze(dataset, metric) fetches the frame first. Use version with a warehouse for offline analysis. Dates must be YYYY or YYYY-MM. Comparisons stay within the same region and currency. Missing references stay null.
+
+|Metric|Definition|
+|---|---|
+|yoy, mom|Percent change from the same period one year ago or the preceding month. MoM needs monthly data.|
+|change, pp|Difference from the preceding period in original units or percentage points for percent series.|
+|moving_average|Mean of a complete trailing window including the current observation. Pass periods from 1 to 1200, default 3.|
+|index|100 times the value divided by the specified base period value.|
+|cagr|Annualized compound growth in percent since the base or first numeric period per group. Uses positive endpoints and elapsed calendar time, even across gaps.|
+
+Ratios require a positive denominator. For rates, use pp to compare percentage points. Interpret changes across boundary and methodology breaks with care.
+
+compare_regions uses 2–12 compatible BNS series. Choose labour for one year in 2001–2025 or city housing for 2026. Rank 1 is the highest value within the selected locations for each period. Ties share rank and leave gaps. Missing values have no rank. Higher unemployment does not indicate better outcomes.
+
+economy_report aligns WDI population, GDP, GDP per capita, GDP growth and inflation from 2015 through the preceding year by default. Each series has its own latest numeric period. The optional new XLSX file and JSON sidecar are private. Both panel operations accept versions for every series. CLI archive replay takes --warehouse and --versions together, including for analyze.

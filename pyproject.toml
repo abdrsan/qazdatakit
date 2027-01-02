@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "qazdatakit"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Source-aware Python access to Kazakhstan public statistics and exchange rates"
 readme = "README.md"
 license = "MIT"

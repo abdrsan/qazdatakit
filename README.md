@@ -174,3 +174,15 @@ print(atlas.district("751410000", 2024, 2026)["growth_pct"])
 ```
 
 The salary adjustment compounds annual national CPI from start + 1 through end. It cannot measure local living costs. Salary is the annual mean monthly nominal amount. Population compares January 1 endpoints. Check the 2018 and 2022 regional reforms and district boundary changes. Counts include both parent territories and parts. Never add all rows together.
+
+## Development preview · 0.1.0a2
+
+These commands require the current checkout. The first tag v0.1.0a1 predates them. The workbook shows the last numeric year per indicator, two trend charts, annual values, sources and quality checks. Keep it and its metadata file private. See [formulas, ranking rules and Python examples](docs/api.md#analytics).
+
+```sh
+python -m pip install -e ".[export,mcp]"
+qazdata analyze population yoy
+qazdata analyze inflation pp
+qazdata compare-regions 2025 labor.employed labor.regional_unemployment --region Astana --region Almaty
+qazdata report economy --output economy.xlsx
+```

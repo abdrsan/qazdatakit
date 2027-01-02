@@ -139,11 +139,16 @@ def export(df: pd.DataFrame, path: str | Path) -> None:
         ):
             raise ValueError("XLSX text exceeds 32767 characters. Use CSV or JSON.")
         with pd.ExcelWriter(buffer, engine="openpyxl") as writer:
-            df.to_excel(writer, index=False)
-            for row in writer.sheets["Sheet1"].iter_rows():
-                for cell in row:
-                    if cell.data_type in {"f", "e"}:
-                        cell.data_type = "s"
+            if df.attrs.get("report") == "economy":
+                from .report import write_economy
+
+                write_economy(df, writer)
+            else:
+                df.to_excel(writer, index=False)
+                for row in writer.sheets["Sheet1"].iter_rows():
+                    for cell in row:
+                        if cell.data_type in {"f", "e"}:
+                            cell.data_type = "s"
     elif p.suffix == ".parquet":
         mixed = [
             name

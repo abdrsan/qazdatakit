@@ -12,6 +12,7 @@ import httpx
 import pandas as pd
 from defusedxml.common import DefusedXmlException
 
+from .analytics import ECONOMY, calculate
 from .catalog import (
     CANDIDATES,
     CATALOG,
@@ -546,6 +547,99 @@ class Kazakhstan:
             end=end,
         )
         return out.reset_index(drop=True)
+
+    calculate = staticmethod(calculate)
+
+    @staticmethod
+    def yoy(frame: pd.DataFrame) -> pd.DataFrame:
+        return calculate(frame, "yoy")
+
+    @staticmethod
+    def mom(frame: pd.DataFrame) -> pd.DataFrame:
+        return calculate(frame, "mom")
+
+    @staticmethod
+    def cagr(frame: pd.DataFrame, base: str | None = None) -> pd.DataFrame:
+        return calculate(frame, "cagr", base=base)
+
+    @staticmethod
+    def moving_average(frame: pd.DataFrame, periods: int = 3) -> pd.DataFrame:
+        return calculate(frame, "moving_average", periods=periods)
+
+    def analyze(
+        self,
+        dataset: str,
+        metric: str,
+        *,
+        periods: int = 3,
+        base: str | None = None,
+        version: int | None = None,
+    ) -> pd.DataFrame:
+        frame = self.get(dataset) if version is None else self.local(dataset, version)
+        return calculate(frame, metric, periods=periods, base=base)
+
+    def compare_regions(
+        self,
+        indicators: list[str],
+        year: int,
+        *,
+        regions: list[str] | None = None,
+        versions: dict[str, int] | None = None,
+    ) -> pd.DataFrame:
+        """Rank published values within each exact period and selected geography."""
+        names = None
+        if regions is not None:
+            lookup = housing_city if set(indicators) <= set(HOUSING) else resolve
+            names = [lookup(r) for r in regions]
+            if (
+                not names
+                or None in names
+                or "Kazakhstan" in names
+                or len(set(names)) != len(names)
+            ):
+                raise ValueError("Choose distinct recognized regions or cities")
+        frame = self.panel(indicators, year, year, regional=True, versions=versions)
+        if names is not None:
+            if not set(names) <= set(frame.region):
+                raise ValueError("Region unavailable in selected release")
+            frame = frame.loc[frame.region.isin(names)].copy().reset_index(drop=True)
+        if frame.empty:
+            raise ValueError("No comparable regions")
+        for key in indicators:
+            frame[key + "_rank"] = (
+                frame.groupby("date")[key]
+                .rank(method="min", ascending=False)
+                .astype("Int64")
+            )
+        frame.attrs.update(
+            ranking="Descending values within selected regions per period. Ties share the minimum rank. Missing observations are unranked. Higher does not imply better.",
+            versions=versions,
+        )
+        return frame
+
+    def economy_report(
+        self,
+        start: int = 2015,
+        end: int | None = None,
+        *,
+        output: str | Path | None = None,
+        versions: dict[str, int] | None = None,
+    ) -> pd.DataFrame:
+        """Annual WDI panel, optionally written to a new local workbook."""
+        from .output import export
+
+        if output is not None and Path(output).suffix != ".xlsx":
+            raise ValueError("Use a new .xlsx path")
+        frame = self.panel(
+            list(ECONOMY),
+            start,
+            date.today().year - 1 if end is None else end,
+            versions=versions,
+        )
+        frame.attrs.update(versions=versions, report="economy")
+        if output is not None:
+            export(frame, output)
+        return frame
 
     @_network_batch
     def panel(
