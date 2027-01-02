@@ -186,6 +186,17 @@ def main() -> int:
         epilog="Examples: qazdata analyze population yoy | qazdata analyze inflation pp | qazdata analyze population index --base 2015",
     )
     analysis.add_argument("dataset")
+    analysis.add_argument(
+        "--start",
+        type=int,
+        help="First output year. Earlier observations still inform calculations.",
+    )
+    analysis.add_argument("--end", type=int, help="Last output year, inclusive")
+    analysis.add_argument(
+        "--latest",
+        type=int,
+        help="Keep the last N distinct periods in range, including missing values and all regions",
+    )
     analysis.add_argument("metric", choices=METRICS)
     analysis.add_argument(
         "--base", help="YYYY or YYYY-MM. Required for index, optional for cagr."
@@ -451,6 +462,9 @@ def main() -> int:
                         args.dataset,
                         args.metric,
                         base=args.base,
+                        start=args.start,
+                        end=args.end,
+                        latest=args.latest,
                         periods=args.periods,
                         version=versions[args.dataset] if versions else None,
                     )

@@ -33,7 +33,13 @@ from .connectors.regional import HousingCache, housing_city, parse_regional
 from .connectors.workbooks import workbook
 from .living import definition_changed, interval, manifest, validate_update
 from .normalization import region as resolve
-from .quality import apply_flags, apply_panel_flags, labour_report, validate_tolerance
+from .quality import (
+    apply_flags,
+    apply_panel_flags,
+    labour_report,
+    refresh_flags,
+    validate_tolerance,
+)
 from .transport import NotModified, Transport
 from .validation import validate as check
 from .warehouse import ValueChange, Warehouse
@@ -574,9 +580,44 @@ class Kazakhstan:
         periods: int = 3,
         base: str | None = None,
         version: int | None = None,
+        start: int | None = None,
+        end: int | None = None,
+        latest: int | None = None,
     ) -> pd.DataFrame:
+        """Compute on full history, then select inclusive years and the last N distinct periods."""
+        lo = 1 if start is None else start
+        hi = 9999 if end is None else end
+        if type(lo) is not int or type(hi) is not int or not 1 <= lo <= hi <= 9999:
+            raise ValueError("Invalid year bounds")
+        if latest is not None and (type(latest) is not int or latest < 1):
+            raise ValueError("Expected latest >= 1")
         frame = self.get(dataset) if version is None else self.local(dataset, version)
-        return calculate(frame, metric, periods=periods, base=base)
+        out = calculate(frame, metric, periods=periods, base=base)
+        if start is None and end is None and latest is None:
+            return out
+        mask = out["date"].astype(str).str[:4].astype(int).between(lo, hi)
+        if latest is not None:
+            labels = sorted(out.loc[mask, "date"].unique())[-latest:]
+            mask &= out["date"].isin(labels)
+        selected = out.loc[mask].copy().reset_index(drop=True)
+        calculation = dict(out.attrs["calculation"])
+        calculation.update(
+            start=start,
+            end=end,
+            latest=latest,
+            missing=int(selected[metric].isna().sum()),
+            scope="Calculated before period selection",
+        )
+        if out.attrs.get("quality_flags"):
+            calculation["input_issues"] = sorted(
+                {f["id"] for f in out.attrs["quality_flags"]}
+            )
+        selected.attrs["calculation"] = calculation
+        if end is not None:
+            selected.attrs["historical_selection"] = True
+        if len(selected) != len(out) and "full_history" in selected.attrs:
+            selected.attrs["full_history"] = False
+        return refresh_flags(selected)
 
     def compare_regions(
         self,

@@ -316,8 +316,11 @@ def analyze_series(
     base: str | None = None,
     version: StrictInt | None = None,
     offset: StrictInt = 0,
+    start: StrictInt | None = None,
+    end: StrictInt | None = None,
+    latest: StrictInt | None = None,
 ) -> dict[str, Any]:
-    """Append yoy, mom, change, pp, moving_average, index or cagr. Use YYYY or YYYY-MM base. Missing exact periods stay null."""
+    """Append yoy, mom, change, pp, moving_average, index or cagr. Use YYYY or YYYY-MM base. Missing exact periods stay null. After calculation, restrict to inclusive years and the latest N distinct periods."""
     if offset < 0:
         raise ValueError("Expected offset >= 0")
     with Kazakhstan(
@@ -326,7 +329,14 @@ def analyze_series(
         return _bounded(
             result(
                 kz.analyze(
-                    dataset, metric, periods=periods, base=base, version=version
+                    dataset,
+                    metric,
+                    periods=periods,
+                    base=base,
+                    version=version,
+                    start=start,
+                    end=end,
+                    latest=latest,
                 ),
                 offset=offset,
             )

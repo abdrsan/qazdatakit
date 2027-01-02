@@ -162,6 +162,14 @@ def manifest(
         "next_expected_update": None,
         "check_interval_seconds": interval(d),
         "freshness_status": status,
+        "latest_period_stale": report.stale if report else None,
+        "stale_groups": {
+            name: detail.latest_value_period
+            for name, detail in report.freshness.items()
+            if detail.stale is True
+        }
+        if report
+        else {},
         "dataset_version": meta.get("version"),
         "checksum": meta.get("digest"),
         "checksum_format": meta.get("digest_format"),

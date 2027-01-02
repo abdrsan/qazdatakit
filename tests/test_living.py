@@ -399,3 +399,28 @@ def test_site_allows_rolling_quotes(tmp_path, site_builder):
     assert (
         site_builder(tmp_path, {key: new})[key]["first_observation_period"] == next_day
     )
+
+
+def test_manifest_distinguishes_old_group_from_current_series():
+    from datetime import date
+
+    import pandas as pd
+
+    from qazdatakit.living import manifest
+
+    d = Kazakhstan.describe("labor.employed")
+    frame = pd.DataFrame(
+        {
+            "date": ["2009", str(date.today().year - 1)],
+            "region": ["South Kazakhstan", "Astana"],
+            "value": [1.0, 2.0],
+        }
+    )
+    frame.attrs.update(d.model_dump())
+    report = manifest(d, frame)
+    assert report["freshness_status"] == "STALE"
+    assert report["latest_period_stale"] is False
+    assert report["stale_groups"] == {"South Kazakhstan": "2009"}
+    frame.attrs["historical_selection"] = True
+    assert manifest(d, frame)["stale_groups"] == {}
+    assert manifest(d)["latest_period_stale"] is None

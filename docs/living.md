@@ -56,3 +56,7 @@ Pass a saved version to cite or use the latest verified local version. Without a
 A saved citation keeps the capture's original URL, terms and limitations. The warning `catalog_definition_changed` means the current catalog differs. A change to the URL, title, terms or notes triggers a full fetch even inside the polling interval. A change to geography, unit, source, frequency or indicator blocks automatic replacement. Review the new definition and use a separate archive if it describes a different series.
 
 If another writer saves a version during your request, the delayed write fails with `Archive changed during refresh`. Read status and history again before retrying. This also protects two simultaneous first downloads.
+
+### Why can a recent series be stale?
+
+In development version 0.1.0a2, status and refresh expose `latest_period_stale` for the newest numeric observation in the whole selection. Null means age was not assessed. The `stale_groups` map lists affected regions or currencies and their last numeric periods. A historical territory can stop reporting while other regions continue. In that case the overall status can be STALE even when the latest period is recent. Check boundary definitions before comparing or combining regions.

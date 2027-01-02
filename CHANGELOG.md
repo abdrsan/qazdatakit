@@ -2,6 +2,8 @@
 
 ## Unreleased · 0.1.0a2
 
+- Explain stale status with the latest period assessment and affected groups in status and refresh.
+- Filter calculated results by year and latest periods, keeping earlier reference data for growth and moving averages.
 - Add CLI version reporting, usage hints and workbook destination checks before downloads.
 - Add exact-calendar metrics, regional rankings and an annual WDI workbook. MCP returns read-only report data.
 

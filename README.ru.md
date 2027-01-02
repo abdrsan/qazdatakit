@@ -36,7 +36,7 @@ qazdata cite population --warehouse study.sqlite --format apa
 ```sh
 python -m pip install --upgrade "qazdatakit[export,mcp] @ git+https://github.com/abdrsan/qazdatakit.git@master"
 qazdata --version
-qazdata analyze population yoy
+qazdata analyze population yoy --latest 5
 qazdata analyze inflation pp
 qazdata compare-regions 2025 labor.employed labor.regional_unemployment --region Astana --region Almaty
 qazdata report economy --output economy.xlsx

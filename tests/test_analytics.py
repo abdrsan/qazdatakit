@@ -139,7 +139,9 @@ def test_live_economy(tmp_path):
     with Kazakhstan() as kz:
         df = kz.economy_report(2020, 2025, output=tmp_path / "economy.xlsx")
         assert all(df[key].notna().any() for key in ECONOMY)
-        assert kz.analyze("population", "yoy").yoy.notna().any()
+        recent = kz.analyze("population", "yoy", start=2020, end=2025, latest=3)
+        assert recent.date.tolist() == ["2023", "2024", "2025"]
+        assert recent.yoy.notna().all()
 
 
 @pytest.mark.live
@@ -184,6 +186,16 @@ def test_pinned_analysis_and_cli_errors(monkeypatch, tmp_path, capsys):
     monkeypatch.setattr(sys, "argv", args + [json.dumps(versions)])
     assert cli.main() == 0
     assert json.loads(capsys.readouterr().out)["rows"][1]["yoy"] == pytest.approx(0.1)
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        args
+        + [json.dumps(versions), "--start", "2020", "--end", "2024", "--latest", "2"],
+    )
+    assert cli.main() == 0
+    result = json.loads(capsys.readouterr().out)
+    assert result["period"] == ["2023", "2024"] and result["total"] == 2
+    assert result["rows"][0]["yoy"] is not None
     monkeypatch.setattr(sys, "argv", args + ["{}"])
     assert cli.main() == 2
 
@@ -228,3 +240,63 @@ def test_cli_version(qazdata_command):
         subprocess.check_output([qazdata_command, "--version"], text=True).strip()
         == f"QazDataKit {__version__}"
     )
+
+
+def test_analysis_year_window_preserves_base(monkeypatch):
+    df = series(["2022", "2023", "2024", "2025"], [100, 110, 121, None])
+    df.attrs["full_history"] = True
+    monkeypatch.setattr(Kazakhstan, "get", lambda *args: df)
+    with Kazakhstan() as kz:
+        out = kz.analyze("population", "yoy", start=2024, end=2024)
+        assert len(out) == 1 and out.yoy.iloc[0] == pytest.approx(10)
+        assert out.attrs["calculation"]["missing"] == 0
+        assert not out.attrs["full_history"] and df.attrs["full_history"]
+        assert (
+            kz.analyze("population", "index", base="2022", start=2024)["index"].iloc[0]
+            == 121
+        )
+        assert kz.analyze("population", "yoy", latest=1).yoy.isna().all()
+        assert kz.analyze("population", "yoy", end=2000).empty
+
+
+def test_analysis_months_keep_all_cities(monkeypatch):
+    df = series(
+        ["2025-12", "2025-12", "2026-01", "2026-01", "2026-02", "2026-02"],
+        [10, 100, 12, 101, 14, 102],
+        "monthly",
+    )
+    df["region"] = ["Astana", "Almaty"] * 3
+    monkeypatch.setattr(Kazakhstan, "get", lambda *args: df)
+    result = mcp.analyze_series(
+        "housing.rent", "moving_average", periods=3, start=2026, latest=1
+    )
+    assert result["total"] == 2
+    assert [row["moving_average"] for row in result["rows"]] == [12, 101]
+
+
+@pytest.mark.parametrize(
+    "options",
+    [{"latest": 0}, {"latest": True}, {"start": 2024, "end": 2023}, {"end": "2025"}],
+)
+def test_analysis_invalid_window_before_fetch(monkeypatch, options):
+    monkeypatch.setattr(
+        Kazakhstan, "get", lambda *args: pytest.fail("Unexpected download")
+    )
+    with Kazakhstan() as kz, pytest.raises(ValueError):
+        kz.analyze("population", "yoy", **options)
+
+
+def test_window_preserves_input_issue_without_wrong_row(monkeypatch):
+    from qazdatakit.quality import apply_flags
+
+    df = series(["2018", "2019", "2020"], [5.0, 3.6, 4.8])
+    df["region"] = "Kazakhstan"
+    df.attrs.update(id="labor.regional_unemployment", unit="%")
+    monkeypatch.setattr(Kazakhstan, "get", lambda *args: apply_flags(df, "warn"))
+    with Kazakhstan() as kz:
+        result = kz.analyze("labor.regional_unemployment", "pp", start=2020)
+        assert result.attrs["calculation"]["input_issues"] == ["KI-001"]
+        assert not result.attrs.get("quality_flags")
+        assert result.pp.iloc[0] == pytest.approx(1.2)
+        inside = kz.analyze("labor.regional_unemployment", "pp", start=2019)
+        assert inside.attrs["quality_flags"][0]["rows"] == [0]

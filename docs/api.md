@@ -185,3 +185,12 @@ Ratios require a positive denominator. For rates, use pp to compare percentage p
 compare_regions uses 2–12 compatible BNS series. Choose labour for one year in 2001–2025 or city housing for 2026. Rank 1 is the highest value within the selected locations for each period. Ties share rank and leave gaps. Missing values have no rank. Higher unemployment does not indicate better outcomes.
 
 economy_report aligns WDI population, GDP, GDP per capita, GDP growth and inflation from 2015 through the preceding year by default. Each series has its own latest numeric period. The optional new XLSX file and JSON sidecar are private. Both panel operations accept versions for every series. CLI archive replay takes --warehouse and --versions together, including for analyze.
+
+### Recent periods and gaps
+
+```sh
+qazdata analyze population yoy --start 2020 --end 2025 --latest 3
+qazdata analyze housing.rent moving_average --periods 3 --latest 2
+```
+
+In Python use `kz.analyze("population", "yoy", start=2020, end=2025, latest=3)`. MCP accepts the same optional arguments on `analyze_series`. The calculation uses the entire input first, including the original CAGR base and earlier reference periods. Output years are inclusive. Then the most recent N distinct dates are kept across all locations, before pagination. A missing value keeps its date and remains null. An absent period is never filled. A source issue outside the output can still affect calculations. Check `metadata.calculation.input_issues` for known issues anywhere in the input. Strict mode checks the whole input.
